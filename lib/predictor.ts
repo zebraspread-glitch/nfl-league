@@ -17,6 +17,13 @@ export const MAX_MARGIN = 60;
 export interface Pick {
   winnerId: number;
   margin: number;
+  /**
+   * A game that has actually been played carries its real scores, so the
+   * ladder it builds is the true one rather than the model's guess at a total.
+   * Absent on a tipped game, where the scores are derived from the margin.
+   */
+  winnerScore?: number;
+  loserScore?: number;
 }
 
 export type PickMap = Record<string, Pick>;
@@ -56,6 +63,10 @@ export function effectivePick(matchup: Matchup, picks: PickMap): Pick {
 
 /** Split a projected total into the two scores a margin implies. */
 export function scoresFor(matchup: Matchup, pick: Pick): { winner: number; loser: number } {
+  // A played game needs no projecting: it has its own scores.
+  if (pick.winnerScore != null && pick.loserScore != null) {
+    return { winner: pick.winnerScore, loser: pick.loserScore };
+  }
   const { total } = getMatchupOdds(matchup);
   const winner = (total + pick.margin) / 2;
   return { winner: round2(winner), loser: round2(total - winner) };

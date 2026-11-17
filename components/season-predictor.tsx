@@ -38,12 +38,15 @@ export function SeasonPredictor({
   matchups,
   teams,
   season,
+  results = {},
 }: {
   matchups: Matchup[];
   teams: TeamMeta[];
   season: number;
+  /** Games already played, by matchup id. Locked: they count, but cannot be tipped. */
+  results?: PickMap;
 }) {
-  const [picks, setPicks] = useState<PickMap>({});
+  const [userPicks, setUserPicks] = useState<PickMap>({});
   const [ready, setReady] = useState(false);
   const [cursor, setCursor] = useState(0);
   const [manual, setManual] = useState(false);
@@ -51,23 +54,29 @@ export function SeasonPredictor({
   const [teamFilter, setTeamFilter] = useState<number | null>(null);
   const [copied, setCopied] = useState(false);
 
+  // The games still to be played: the only ones there is anything to tip.
+  const open = useMemo(() => matchups.filter((m) => !results[m.id]), [matchups, results]);
+  // A real result always beats a stored pick, so a week settling after
+  // someone tipped it replaces their guess rather than arguing with it.
+  const picks = useMemo(() => ({ ...userPicks, ...results }), [userPicks, results]);
+
   useEffect(() => {
     /* eslint-disable react-hooks/set-state-in-effect */
     try {
       const raw = localStorage.getItem(STORAGE_KEY);
       if (raw) {
         const stored = JSON.parse(raw) as PickMap;
-        setPicks(stored);
-        const firstOpen = matchups.findIndex((m) => !stored[m.id]);
-        setCursor(firstOpen === -1 ? matchups.length - 1 : firstOpen);
+        setUserPicks(stored);
+        const firstOpen = open.findIndex((m) => !stored[m.id]);
+        setCursor(firstOpen === -1 ? Math.max(0, open.length - 1) : firstOpen);
       }
     } catch {}
     setReady(true);
     /* eslint-enable react-hooks/set-state-in-effect */
-  }, [matchups]);
+  }, [open]);
 
   const commit = (updater: (prev: PickMap) => PickMap) =>
-    setPicks((prev) => {
+    setUserPicks((prev) => {
       const next = updater(prev);
       try {
         localStorage.setItem(STORAGE_KEY, JSON.stringify(next));
@@ -78,9 +87,9 @@ export function SeasonPredictor({
   const ladder = useMemo(() => buildLadder(matchups, picks, teams), [matchups, picks, teams]);
   const finals = useMemo(() => buildFinals(ladder, picks), [ladder, picks]);
 
-  const tipped = matchups.filter((m) => picks[m.id]).length;
-  const seasonDone = tipped === matchups.length;
-  const game = matchups[Math.min(cursor, matchups.length - 1)];
+  const tipped = open.filter((m) => picks[m.id]).length;
+  const seasonDone = tipped === open.length;
+  const game = open[Math.min(cursor, open.length - 1)] ?? matchups[matchups.length - 1];
   const pick = picks[game.id];
   const activePick = pick ?? modelPick(game);
   const line = modelLine(game);
@@ -102,27 +111,32 @@ export function SeasonPredictor({
     const pool = filtered();
     const at = pool.findIndex((m) => m.id === game.id);
     const nextGame = pool.slice(at + 1).find((m) => !nextPicks[m.id]) ?? pool[at + 1];
-    if (nextGame) setCursor(matchups.indexOf(nextGame));
+    if (nextGame) setCursor(open.indexOf(nextGame));
   };
 
   const filtered = () =>
     teamFilter == null
-      ? matchups
-      : matchups.filter((m) => m.away.team.id === teamFilter || m.home.team.id === teamFilter);
+      ? open
+      : open.filter((m) => m.away.team.id === teamFilter || m.home.team.id === teamFilter);
 
   const prev = () => {
     const pool = filtered();
     const at = pool.findIndex((m) => m.id === game.id);
-    if (at > 0) setCursor(matchups.indexOf(pool[at - 1]));
+    if (at > 0) setCursor(open.indexOf(pool[at - 1]));
   };
 
   const runAutoTip = () => {
-    commit((prev) => autoTip(matchups, withoutFinalsPicks(prev), Date.now()));
-    setCursor(matchups.length - 1);
+    // Played games go in so autoTip leaves them alone and simulates only what
+    // is left, then come back out: a result is not a pick of ours to store.
+    commit((prev) => {
+      const filled = autoTip(matchups, withoutFinalsPicks({ ...prev, ...results }), Date.now());
+      return Object.fromEntries(Object.entries(filled).filter(([id]) => !results[id]));
+    });
+    setCursor(Math.max(0, open.length - 1));
   };
 
   const reset = () => {
-    setPicks({});
+    setUserPicks({});
     setCursor(0);
     try {
       localStorage.removeItem(STORAGE_KEY);
@@ -155,7 +169,7 @@ export function SeasonPredictor({
               {game.away.team.name} v {game.home.team.name}
             </div>
             <div className="text-xs text-text-muted">
-              {game.id.endsWith("-primetime") ? "Primetime" : `Game ${cursor + 1} of ${matchups.length}`}
+              {game.id.endsWith("-primetime") ? "Primetime" : `Game ${cursor + 1} of ${open.length}`}
             </div>
           </div>
 
@@ -243,7 +257,7 @@ export function SeasonPredictor({
           <ControlButton onClick={() => setShowFixture((s) => !s)}>
             <span className="block">Fixture</span>
             <span className="block text-[11px] font-normal normal-case text-text-muted">
-              {ready ? `${tipped} / ${matchups.length} tipped` : " "}
+              {ready ? `${tipped} / ${open.length} tipped` : " "}
             </span>
           </ControlButton>
         </div>
@@ -252,11 +266,14 @@ export function SeasonPredictor({
           <FixturePanel
             matchups={matchups}
             picks={picks}
+            results={results}
             teams={teams}
             teamFilter={teamFilter}
             onFilter={setTeamFilter}
             onJump={(m) => {
-              setCursor(matchups.indexOf(m));
+              const at = open.indexOf(m);
+              if (at === -1) return; // already played: nothing to tip
+              setCursor(at);
               setShowFixture(false);
             }}
             currentId={game.id}
@@ -268,7 +285,7 @@ export function SeasonPredictor({
         ) : (
           <Card>
             <div className="px-4 py-3 text-sm text-text-muted">
-              Untipped games stay out of the ladder. Tip each game or hit AutoTip to fill the regular season.
+              Played weeks are locked in and already counted. Untipped games stay out of the ladder — tip the rest or hit AutoTip.
             </div>
           </Card>
         )}
@@ -308,6 +325,7 @@ function ControlButton({ onClick, children }: { onClick: () => void; children: R
 function FixturePanel({
   matchups,
   picks,
+  results = {},
   teams,
   teamFilter,
   onFilter,
@@ -316,6 +334,7 @@ function FixturePanel({
 }: {
   matchups: Matchup[];
   picks: PickMap;
+  results?: PickMap;
   teams: TeamMeta[];
   teamFilter: number | null;
   onFilter: (id: number | null) => void;
@@ -355,6 +374,7 @@ function FixturePanel({
       </div>
       <div className="max-h-80 overflow-y-auto">
         {list.map((m) => {
+          const played = results[m.id];
           const p = picks[m.id];
           const preview = p ?? modelPick(m);
           const winner = preview.winnerId === m.home.team.id ? m.home.team : m.away.team;
@@ -362,17 +382,26 @@ function FixturePanel({
             <button
               key={m.id}
               type="button"
+              disabled={Boolean(played)}
               onClick={() => onJump(m)}
-              className={`flex w-full items-center gap-2 border-b border-border px-3 py-2 text-left text-sm hover:bg-card-hover ${
-                m.id === currentId ? "bg-teal/10" : ""
-              }`}
+              className={`flex w-full items-center gap-2 border-b border-border px-3 py-2 text-left text-sm ${
+                played ? "cursor-default opacity-70" : "hover:bg-card-hover"
+              } ${m.id === currentId ? "bg-teal/10" : ""}`}
             >
               <span className="w-8 shrink-0 font-cond text-xs text-text-muted">W{m.week}</span>
               <span className="min-w-0 flex-1 truncate font-cond">
                 {m.away.team.abbrev} v {m.home.team.abbrev}
               </span>
-              <span className={`shrink-0 font-cond text-xs ${p ? "text-teal" : "text-text-dim"}`}>
-                {p ? `${winner.abbrev} by ${p.margin}` : `Model ${winner.abbrev} by ${preview.margin}`}
+              <span
+                className={`shrink-0 font-cond text-xs ${
+                  played ? "text-text-muted" : p ? "text-teal" : "text-text-dim"
+                }`}
+              >
+                {played
+                  ? `${winner.abbrev} ${played.winnerScore?.toFixed(1)}-${played.loserScore?.toFixed(1)}`
+                  : p
+                    ? `${winner.abbrev} by ${p.margin}`
+                    : `Model ${winner.abbrev} by ${preview.margin}`}
               </span>
             </button>
           );
