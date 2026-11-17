@@ -1,5 +1,6 @@
 import { getScoringConsistency, type ConsistencyRow } from "@/lib/insights";
 import { Card, PageIntro, SectionHeader, TeamAvatar, TeamLink } from "@/components/ui";
+import { GAME_SEASON_RANGE } from "@/lib/league-data";
 
 export const revalidate = 3600;
 
@@ -22,7 +23,7 @@ export default async function ConsistencyPage() {
     <div className="space-y-3">
       <PageIntro
         title="Boom or Bust"
-        subtitle="Which franchises are steady, which swing wildly (2021–2025 regular season)"
+        subtitle={`Which franchises are steady, which swing wildly (${GAME_SEASON_RANGE} regular season)`}
       />
 
       <Card className="p-4 text-sm text-text-muted">

@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { getAllTimeRecords } from "@/lib/league-data";
+import { GAME_SEASONS, getAllTimeRecords } from "@/lib/league-data";
 import { Card, SectionHeader, PageIntro, TeamAvatar } from "@/components/ui";
 import type { AllTimeRecord } from "@/lib/types";
 
@@ -17,7 +17,10 @@ export default function RecordsPage() {
 
   return (
     <div className="space-y-3">
-      <PageIntro title="All-Time Records" subtitle="Career totals across 2021–2025 (by franchise)" />
+      <PageIntro
+        title="All-Time Records"
+        subtitle={`Career totals across ${GAME_SEASONS[0]}–${GAME_SEASONS[GAME_SEASONS.length - 1]} (by franchise)`}
+      />
 
       <Link href="/records/games">
         <Card className="flex items-center gap-3 px-4 py-3 hover:bg-card-hover">
@@ -65,8 +68,9 @@ export default function RecordsPage() {
       </Card>
 
       <p className="px-1 text-xs text-text-muted">
-        Aggregated by franchise across all NFL.com seasons (renamed teams merged — e.g. Garytrentjr →
+        Aggregated by franchise across every season played (renamed teams merged — e.g. Garytrentjr →
         Brownlowrowbottom). Win %, points and titles are real; ties broken by championships then win %.
+        The season in play counts toward records as it goes, but cannot win a title until it is over.
       </p>
     </div>
   );

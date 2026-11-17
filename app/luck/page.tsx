@@ -1,5 +1,6 @@
 import { getAllPlayStandings, type AllPlayRow } from "@/lib/insights";
 import { Card, PageIntro, SectionHeader, TeamAvatar, TeamLink } from "@/components/ui";
+import { GAME_SEASON_RANGE } from "@/lib/league-data";
 
 export const revalidate = 3600;
 
@@ -26,7 +27,7 @@ export default async function LuckPage() {
     <div className="space-y-3">
       <PageIntro
         title="Luck & All-Play"
-        subtitle="If everyone played everyone, every week (2021–2025 regular season)"
+        subtitle={`If everyone played everyone, every week (${GAME_SEASON_RANGE} regular season)`}
       />
 
       <Card className="p-4 text-sm text-text-muted">

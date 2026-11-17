@@ -22,7 +22,12 @@ export const CURRENT_SEASON = 2026;
 /** Off-season fallback only. The week actually in play comes from Sleeper via
  *  `getCurrentWeek()` — do not read this to decide what to show. */
 export const CURRENT_WEEK = 1;
+/** Completed seasons. Champions, brackets and final standings come from these. */
 export const HISTORY_SEASONS = [2021, 2022, 2023, 2024, 2025];
+/** Seasons with game-by-game data, the one being played included. */
+export const GAME_SEASONS = [...HISTORY_SEASONS, CURRENT_SEASON];
+/** "2021–2026", for the subtitles of pages built on the game data. */
+export const GAME_SEASON_RANGE = `${GAME_SEASONS[0]}–${GAME_SEASONS[GAME_SEASONS.length - 1]}`;
 
 export function getFallbackStandings(): Standing[] {
   return [];
@@ -724,12 +729,32 @@ interface RawSeason {
   championTeamId: number | null;
   runnerUp: string | null;
   teams: RawSeasonTeam[];
+  /** Set on the season being played: no champion, and no final standings yet. */
+  inProgress?: boolean;
+  /** How far the in-progress season has been counted. */
+  throughWeek?: number;
 }
 
 const HISTORY = historyData as unknown as Record<string, RawSeason>;
 
+/** Completed seasons only — what the history and champions pages are about. */
 function rawSeasons(): RawSeason[] {
   return HISTORY_SEASONS.map((y) => HISTORY[String(y)]).filter(Boolean);
+}
+
+/**
+ * Every season a team has played, the one in progress last.
+ *
+ * Records, head-to-head and team pages are about games played, so they count
+ * the current season as soon as a week of it is in the data. Anything decided
+ * by where a season finished — titles, runner-up, podiums, best finish — has
+ * to ignore it, since it has not finished.
+ */
+function playedSeasons(): RawSeason[] {
+  const live = HISTORY[String(CURRENT_SEASON)];
+  return live && !HISTORY_SEASONS.includes(CURRENT_SEASON)
+    ? [...rawSeasons(), live]
+    : rawSeasons();
 }
 
 export function getSeasonResults(): SeasonResult[] {
@@ -769,7 +794,7 @@ export function getSeasonResults(): SeasonResult[] {
 export function getAllTimeRecords(): AllTimeRecord[] {
   const acc = new Map<number, AllTimeRecord>();
 
-  for (const s of rawSeasons()) {
+  for (const s of playedSeasons()) {
     for (const t of s.teams) {
       const id = franchiseIdForName(t.name);
       if (!id) continue;
@@ -798,13 +823,16 @@ export function getAllTimeRecords(): AllTimeRecord[] {
       rec.ties += t.ties;
       rec.pointsFor += t.pointsFor;
       rec.pointsAgainst += t.pointsAgainst;
-      if (t.finalRank === 1) {
-        rec.championships += 1;
-        rec.titleYears.push(s.year);
+      // A season still being played has no finish to credit anyone with.
+      if (!s.inProgress) {
+        if (t.finalRank === 1) {
+          rec.championships += 1;
+          rec.titleYears.push(s.year);
+        }
+        if (t.finalRank === 2) rec.runnerUps += 1;
+        if (t.finalRank <= 3) rec.podiums += 1;
+        rec.bestFinish = Math.min(rec.bestFinish, t.finalRank);
       }
-      if (t.finalRank === 2) rec.runnerUps += 1;
-      if (t.finalRank <= 3) rec.podiums += 1;
-      rec.bestFinish = Math.min(rec.bestFinish, t.finalRank);
       acc.set(id, rec);
     }
   }
@@ -828,7 +856,7 @@ export function getAllTimeRecords(): AllTimeRecord[] {
 
 export function getFranchiseSeasons(teamId: number): FranchiseSeason[] {
   const out: FranchiseSeason[] = [];
-  for (const s of rawSeasons()) {
+  for (const s of playedSeasons()) {
     const row = s.teams.find((t) => franchiseIdForName(t.name) === teamId);
     if (!row) continue;
     const byRegular = [...s.teams].sort(
@@ -846,7 +874,9 @@ export function getFranchiseSeasons(teamId: number): FranchiseSeason[] {
       ties: row.ties,
       pointsFor: row.pointsFor,
       pointsAgainst: row.pointsAgainst,
-      champion: row.finalRank === 1,
+      champion: !s.inProgress && row.finalRank === 1,
+      inProgress: Boolean(s.inProgress),
+      throughWeek: s.throughWeek,
     });
   }
   return out.sort((a, b) => b.season - a.season);

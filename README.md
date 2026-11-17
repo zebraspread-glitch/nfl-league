@@ -95,9 +95,35 @@ games from 2021-2025. Browse them at `/games` (by season/week) and
 `/games/<id>` (full boxscore). Team pages list a franchise's real recent
 historical games linking to boxscores.
 
-The Scoreboard, Matchups and current Standings views are 2026-only and require
-live ESPN data. Older seasons live under History, Records, Head to Head and
-Every Game.
+### The season in play
+
+The 2026 season is on Sleeper, not NFL.com, so it has its own ingest:
+
+```bash
+node scripts/fetch-sleeper-games.mjs   # -> data/games/2026.json + the 2026 row in data/history.json
+```
+
+Run it after each week finalises. It writes finished weeks only — a week being
+played is left to the live pages — and it is safe to run repeatedly, since each
+run rewrites the season from scratch.
+
+Why it is more than a download: the NFL.com years key players on NFL.com ids,
+which Sleeper does not carry, so the crosswalk is rebuilt from the data already
+on disk by name and position ("C. McCaffrey|RB"), with the club settling shared
+names. Where two players would land on one career the script refuses to write
+anything and names them, and the answer goes in `OVERRIDE` at the top of the
+file. Players new to the league get a stable synthetic id instead of being
+merged into somebody else's record.
+
+`HISTORY_SEASONS` in [lib/league-data.ts](lib/league-data.ts) stays the
+completed seasons — champions, brackets and final standings are about those.
+`GAME_SEASONS` adds the season in play, and is what records, head-to-head, team
+pages, leaders and the rest of the game-derived pages count. The in-progress
+season carries `inProgress: true` in `data/history.json`, which is what keeps it
+out of titles, runner-up, podiums and best finish until it is over.
+
+The Scoreboard, Matchups and current Standings views are live from Sleeper.
+Older seasons live under History, Records, Head to Head and Every Game.
 
 ### Matchup replays
 

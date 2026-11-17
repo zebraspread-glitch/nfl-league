@@ -375,9 +375,16 @@ function SeasonRow({ season, alt }: { season: FranchiseSeason; alt: boolean }) {
     <div className={`flex items-center gap-3 px-4 py-2 ${alt ? "bg-card" : "bg-row"}`}>
       <span className="w-12 font-cond text-sm font-semibold">{season.season}</span>
       <span className="flex w-8 justify-center">
-        <Hexagon value={season.finalRank} tone={rankBadgeTone(season.finalRank)} size="sm" />
+        {/* A season still being played has no finishing place to show. */}
+        <Hexagon
+          value={season.inProgress ? "–" : season.finalRank}
+          tone={season.inProgress ? "grey" : rankBadgeTone(season.finalRank)}
+          size="sm"
+        />
       </span>
-      <span className="min-w-0 flex-1 truncate text-xs text-text-muted">{season.name}</span>
+      <span className="min-w-0 flex-1 truncate text-xs text-text-muted">
+        {season.inProgress ? `${season.name} · through week ${season.throughWeek}` : season.name}
+      </span>
       <span className="w-12 text-center font-cond text-sm tabular-nums">
         {season.wins}-{season.losses}
       </span>

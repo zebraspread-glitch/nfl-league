@@ -1,6 +1,6 @@
 import { getCountingGames, type Game, type GamePlayer } from "./games";
 import { franchiseForName, franchiseIdForName } from "./franchises";
-import { HISTORY_SEASONS } from "./league-data";
+import { GAME_SEASONS } from "./league-data";
 import type { TeamMeta } from "./types";
 
 // Per-player career aggregation built directly from the scraped game-by-game
@@ -159,7 +159,7 @@ function buildEntry(game: Game, side: "home" | "away", p: GamePlayer): PlayerGam
   };
 }
 
-const LATEST_SEASON = Math.max(...HISTORY_SEASONS);
+const LATEST_SEASON = Math.max(...GAME_SEASONS);
 
 /** Collapse chronological game entries into franchise stints, splitting on
  *  every roster change (covers mid-season trades) and merging consecutive

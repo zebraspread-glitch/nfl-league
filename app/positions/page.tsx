@@ -1,5 +1,6 @@
 import { getPositionalBreakdown, type InsightPosition } from "@/lib/insights";
 import { Card, PageIntro, SectionHeader, TeamAvatar, TeamLink } from "@/components/ui";
+import { GAME_SEASON_RANGE } from "@/lib/league-data";
 
 export const revalidate = 3600;
 
@@ -31,7 +32,7 @@ export default async function PositionsPage() {
     <div className="space-y-3">
       <PageIntro
         title="Positional Firepower"
-        subtitle="Where each franchise's points come from (started players, 2021–2025)"
+        subtitle={`Where each franchise's points come from (started players, ${GAME_SEASON_RANGE})`}
       />
 
       <Card>

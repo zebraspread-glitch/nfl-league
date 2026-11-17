@@ -180,6 +180,10 @@ export interface FranchiseSeason {
   pointsFor: number;
   pointsAgainst: number;
   champion: boolean;
+  /** The season being played: the record is a running one, with no finish yet. */
+  inProgress?: boolean;
+  /** For an in-progress season, the last week counted. */
+  throughWeek?: number;
 }
 
 /** High-level dashboard payload for the home page. */

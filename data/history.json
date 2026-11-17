@@ -691,5 +691,160 @@
         "finalRank": 12
       }
     ]
+  },
+  "2026": {
+    "year": 2026,
+    "teamCount": 12,
+    "champion": null,
+    "championTeamId": null,
+    "runnerUp": null,
+    "inProgress": true,
+    "throughWeek": 10,
+    "teams": [
+      {
+        "teamId": 6,
+        "name": "Monke Vengeance",
+        "wins": 9,
+        "losses": 1,
+        "ties": 0,
+        "winPct": 0.9,
+        "streak": "W4",
+        "pointsFor": 1410.72,
+        "pointsAgainst": 1037.46,
+        "finalRank": 0
+      },
+      {
+        "teamId": 8,
+        "name": "Dalts",
+        "wins": 8,
+        "losses": 2,
+        "ties": 0,
+        "winPct": 0.8,
+        "streak": "W1",
+        "pointsFor": 1279.82,
+        "pointsAgainst": 1073.56,
+        "finalRank": 0
+      },
+      {
+        "teamId": 10,
+        "name": "ChiChi",
+        "wins": 7,
+        "losses": 3,
+        "ties": 0,
+        "winPct": 0.7,
+        "streak": "L1",
+        "pointsFor": 1356.66,
+        "pointsAgainst": 1121.1,
+        "finalRank": 0
+      },
+      {
+        "teamId": 4,
+        "name": "GinniVan Jefferson",
+        "wins": 6,
+        "losses": 4,
+        "ties": 0,
+        "winPct": 0.6,
+        "streak": "W1",
+        "pointsFor": 1226.02,
+        "pointsAgainst": 1224.84,
+        "finalRank": 0
+      },
+      {
+        "teamId": 7,
+        "name": "Tinkle Van Ginkel",
+        "wins": 6,
+        "losses": 4,
+        "ties": 0,
+        "winPct": 0.6,
+        "streak": "W2",
+        "pointsFor": 1200.04,
+        "pointsAgainst": 1099.68,
+        "finalRank": 0
+      },
+      {
+        "teamId": 2,
+        "name": "Thomo",
+        "wins": 6,
+        "losses": 4,
+        "ties": 0,
+        "winPct": 0.6,
+        "streak": "W1",
+        "pointsFor": 1163.4,
+        "pointsAgainst": 1198.98,
+        "finalRank": 0
+      },
+      {
+        "teamId": 12,
+        "name": "Lucky Bison",
+        "wins": 6,
+        "losses": 4,
+        "ties": 0,
+        "winPct": 0.6,
+        "streak": "W2",
+        "pointsFor": 1138.28,
+        "pointsAgainst": 1078.98,
+        "finalRank": 0
+      },
+      {
+        "teamId": 1,
+        "name": "Dimmy",
+        "wins": 4,
+        "losses": 6,
+        "ties": 0,
+        "winPct": 0.4,
+        "streak": "L1",
+        "pointsFor": 1056.54,
+        "pointsAgainst": 1244.22,
+        "finalRank": 0
+      },
+      {
+        "teamId": 9,
+        "name": "Paho",
+        "wins": 3,
+        "losses": 7,
+        "ties": 0,
+        "winPct": 0.3,
+        "streak": "L1",
+        "pointsFor": 1203.28,
+        "pointsAgainst": 1252.66,
+        "finalRank": 0
+      },
+      {
+        "teamId": 5,
+        "name": "Lavar Balls",
+        "wins": 2,
+        "losses": 8,
+        "ties": 0,
+        "winPct": 0.2,
+        "streak": "L4",
+        "pointsFor": 1071.88,
+        "pointsAgainst": 1306.36,
+        "finalRank": 0
+      },
+      {
+        "teamId": 11,
+        "name": "Brownlowrowbottom",
+        "wins": 2,
+        "losses": 8,
+        "ties": 0,
+        "winPct": 0.2,
+        "streak": "L2",
+        "pointsFor": 960.86,
+        "pointsAgainst": 1208.8,
+        "finalRank": 0
+      },
+      {
+        "teamId": 3,
+        "name": "De'Aaron Cronin",
+        "wins": 1,
+        "losses": 9,
+        "ties": 0,
+        "winPct": 0.1,
+        "streak": "L9",
+        "pointsFor": 962,
+        "pointsAgainst": 1182.86,
+        "finalRank": 0
+      }
+    ]
   }
 }

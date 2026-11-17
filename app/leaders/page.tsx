@@ -2,6 +2,7 @@ import Link from "next/link";
 import { getPlayerSummaries, type PlayerSummary } from "@/lib/players";
 import { resolvePlayerImage, POS_COLOR } from "@/lib/player-images";
 import { Card, PageIntro, SectionHeader, SectionTitle } from "@/components/ui";
+import { GAME_SEASON_RANGE } from "@/lib/league-data";
 
 export const revalidate = 3600;
 
@@ -63,7 +64,7 @@ export default async function LeadersPage() {
     <div className="space-y-3">
       <PageIntro
         title="All-Time Leaders"
-        subtitle="Career fantasy production for MGL teams (2021–2025, started games)"
+        subtitle={`Career fantasy production for MGL teams (${GAME_SEASON_RANGE}, started games)`}
       />
 
       <Card>

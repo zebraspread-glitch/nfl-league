@@ -12,6 +12,7 @@ import {
 } from "@/lib/scoregami";
 import { Card, PageIntro, SectionHeader, TeamAvatar } from "@/components/ui";
 import type { TeamMeta } from "@/lib/types";
+import { GAME_SEASON_RANGE } from "@/lib/league-data";
 
 export const revalidate = 3600;
 
@@ -27,7 +28,7 @@ export default async function ScoregamiPage() {
     <div className="space-y-3">
       <PageIntro
         title="Scoregami"
-        subtitle={`${book.uniqueScores} unique integer scorelines across ${book.totalGames} matchups, 2021-2025`}
+        subtitle={`${book.uniqueScores} unique integer scorelines across ${book.totalGames} matchups, ${GAME_SEASON_RANGE}`}
       />
 
       <div className="grid grid-cols-2 gap-3">

@@ -1,5 +1,7 @@
 # Rebuilds the data a finished week produces, then pushes it so Vercel deploys.
 #
+#   data/games/<season>.json         boxscores        (scripts/fetch-sleeper-games.mjs)
+#   data/history.json                the season's ladder, same script
 #   data/replays/<season>.json       matchup replays  (scripts/build-replays.mjs)
 #   data/odds-history/<season>.json  ladder snapshots (scripts/build-odds-history.mjs)
 #
@@ -33,6 +35,12 @@ jobs:
         with:
           node-version: "22"
 
+      # The finished week's boxscores, which is what every all-time stat on the
+      # site counts. It refuses to write if two players would share one career,
+      # so a failure here means a name clash to resolve, not a flaky endpoint.
+      - name: Fetch the season in play
+        run: node scripts/fetch-sleeper-games.mjs
+
       # --strict: nobody is reading this output, so a replay that no longer
       # reconstructs Sleeper's own finals fails the job instead of being
       # committed quietly.
@@ -45,15 +53,15 @@ jobs:
 
       - name: Commit and push
         run: |
-          if git diff --quiet -- data/replays data/odds-history; then
+          if git diff --quiet -- data/games data/history.json data/replays data/odds-history; then
             echo "Nothing changed — no week has settled since the last run."
             exit 0
           fi
 
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/replays data/odds-history
+          git add data/games data/history.json data/replays data/odds-history
           git commit \
-            -m "Refresh replays and odds history" \
+            -m "Refresh the season in play, replays and odds history" \
             -m "Automated weekly rebuild (.github/workflows/refresh-weekly-data.yml)."
           git push

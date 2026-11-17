@@ -23,5 +23,10 @@
     "season": 2025,
     "games": 100,
     "playerLines": 3241
+  },
+  {
+    "season": 2026,
+    "games": 60,
+    "playerLines": 1944
   }
 ]

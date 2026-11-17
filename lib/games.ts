@@ -1,5 +1,5 @@
 import { franchiseForName, franchiseIdForName } from "./franchises";
-import { HISTORY_SEASONS, getSeasonResults } from "./league-data";
+import { GAME_SEASONS, HISTORY_SEASONS, getSeasonResults } from "./league-data";
 import { TEAMS } from "./teams";
 import type { SeasonStanding, TeamMeta } from "./types";
 
@@ -78,7 +78,7 @@ export async function getSeasonGames(season: number): Promise<Game[]> {
 }
 
 export async function getAllGames(): Promise<Game[]> {
-  const all = await Promise.all(HISTORY_SEASONS.map(getSeasonGames));
+  const all = await Promise.all(GAME_SEASONS.map(getSeasonGames));
   return all.flat();
 }
 

@@ -6,7 +6,7 @@ import {
   isConsolationGame,
   type Game,
 } from "@/lib/games";
-import { HISTORY_SEASONS } from "@/lib/league-data";
+import { GAME_SEASONS } from "@/lib/league-data";
 import { Card, PageIntro, TeamAvatar, Score } from "@/components/ui";
 import { RoundSelect } from "./round-select";
 
@@ -18,9 +18,9 @@ export default async function GamesPage({
   searchParams: Promise<{ season?: string; week?: string }>;
 }) {
   const { season: sParam, week: wParam } = await searchParams;
-  const season = HISTORY_SEASONS.includes(Number(sParam))
+  const season = GAME_SEASONS.includes(Number(sParam))
     ? Number(sParam)
-    : HISTORY_SEASONS[HISTORY_SEASONS.length - 1];
+    : GAME_SEASONS[GAME_SEASONS.length - 1];
 
   const games = await getSeasonGames(season);
   const weeks = [...new Set(games.map((g) => g.week))].sort((a, b) => a - b);
@@ -34,7 +34,7 @@ export default async function GamesPage({
       <PageIntro title="Every Game" subtitle={`${games.length} games - ${season} - tap a game for the full boxscore`} />
 
       <div className="mb-2 flex gap-1.5 overflow-x-auto px-1 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
-        {HISTORY_SEASONS.map((s) => (
+        {GAME_SEASONS.map((s) => (
           <Link
             key={s}
             href={`/games?season=${s}`}
