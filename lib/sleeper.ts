@@ -123,7 +123,7 @@ function teamNameFor(roster: SleeperRoster, user?: SleeperUser): string {
  * names closely enough for exact/fuzzy matching, so each joined member's
  * Sleeper username is mapped to their franchise id by hand. Confirmed when
  * the 2026 league filled out. Some managers have renamed their Sleeper handle
- * since first joining (e.g. thomopatto→thomoo, lavarballs27→LavarBallsMGL,
+ * since first joining (e.g. thomopatto→thomoo, lavarballs27→BallsMGL,
  * lucasdalts98746→tyhillmgl), so old and new aliases both map to the same
  * franchise id. Ownerless Sleeper rosters are mapped by live roster id below.
  */
@@ -133,13 +133,15 @@ const SLEEPER_USERNAME_TO_TEAM_ID: Record<string, TeamId> = {
   chicook: 10,
   thomopatto: 2, // old handle
   thomoo: 2, // renamed 2026
-  dimmymgl: 1,
+  dimmymgl: 1, // old handle
+  dimmmmy: 1, // renamed mid-2026
   monkevengence: 6,
   lucasdalts98746: 8, // old handle
   tyhillmgl: 8, // Dalts, renamed 2026 (confirmed by owner)
   luckybison: 12,
   lavarballs27: 5, // old handle
-  lavarballsmgl: 5, // renamed 2026
+  lavarballsmgl: 5, // old handle
+  ballsmgl: 5, // renamed mid-2026
   ginnivanjefferson: 4,
   tinklevanginkel: 7, // joined 2026
   deaaroncronin: 3, // joined 2026
