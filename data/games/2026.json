@@ -1793,8 +1793,8 @@
      "name": "H. Mevis",
      "playerId": 2572932,
      "pos": "K",
-     "proTeam": "BAL",
-     "opponent": "@IND",
+     "proTeam": "",
+     "opponent": "",
      "points": 1,
      "started": true,
      "stats": {
@@ -26989,6 +26989,17 @@
     },
     {
      "slot": "BN",
+     "name": "C. Santos",
+     "playerId": 2550636,
+     "pos": "K",
+     "proTeam": "CHI",
+     "opponent": "",
+     "points": 0,
+     "started": false,
+     "stats": {}
+    },
+    {
+     "slot": "BN",
      "name": "M. Stafford",
      "playerId": 79860,
      "pos": "QB",
@@ -28432,6 +28443,2818 @@
      "pos": "WR",
      "proTeam": "MIN",
      "opponent": "@GB",
+     "points": 0,
+     "started": false,
+     "stats": {}
+    }
+   ]
+  }
+ },
+ {
+  "id": "2026-11-1-6",
+  "season": 2026,
+  "week": 11,
+  "home": {
+   "teamId": 6,
+   "name": "Monke Vengeance",
+   "total": 157.26,
+   "players": [
+    {
+     "slot": "QB",
+     "name": "C. Stroud",
+     "playerId": 2569819,
+     "pos": "QB",
+     "proTeam": "HOU",
+     "opponent": "IND",
+     "points": 18.96,
+     "started": true,
+     "stats": {
+      "passYds": 194,
+      "passTD": 3,
+      "passInt": 1,
+      "rushYds": 27
+     }
+    },
+    {
+     "slot": "RB",
+     "name": "J. Gibbs",
+     "playerId": 2569747,
+     "pos": "RB",
+     "proTeam": "DET",
+     "opponent": "TB",
+     "points": 27.8,
+     "started": true,
+     "stats": {
+      "rushYds": 98,
+      "rushTD": 2,
+      "rec": 4,
+      "recYds": 20
+     }
+    },
+    {
+     "slot": "RB",
+     "name": "D. Henry",
+     "playerId": 2556075,
+     "pos": "RB",
+     "proTeam": "BAL",
+     "opponent": "@CAR",
+     "points": 18.1,
+     "started": true,
+     "stats": {
+      "rushYds": 94,
+      "rushTD": 1,
+      "rec": 4,
+      "recYds": 17,
+      "fum": 1
+     }
+    },
+    {
+     "slot": "WR",
+     "name": "J. Chase",
+     "playerId": 2565941,
+     "pos": "WR",
+     "proTeam": "CIN",
+     "opponent": "@WAS",
+     "points": 8.1,
+     "started": true,
+     "stats": {
+      "rec": 5,
+      "recYds": 31
+     }
+    },
+    {
+     "slot": "WR",
+     "name": "C. Lamb",
+     "playerId": 2563848,
+     "pos": "WR",
+     "proTeam": "DAL",
+     "opponent": "TEN",
+     "points": 30.2,
+     "started": true,
+     "stats": {
+      "rec": 11,
+      "recYds": 132,
+      "recTD": 1
+     }
+    },
+    {
+     "slot": "TE",
+     "name": "G. Kittle",
+     "playerId": 2558266,
+     "pos": "TE",
+     "proTeam": "SF",
+     "opponent": "MIN",
+     "points": 18.4,
+     "started": true,
+     "stats": {
+      "rec": 3,
+      "recYds": 34,
+      "recTD": 2
+     }
+    },
+    {
+     "slot": "W/R",
+     "name": "J. Coker",
+     "playerId": 2572920,
+     "pos": "WR",
+     "proTeam": "CAR",
+     "opponent": "BAL",
+     "points": 8.7,
+     "started": true,
+     "stats": {
+      "rec": 4,
+      "recYds": 47
+     }
+    },
+    {
+     "slot": "K",
+     "name": "B. Aubrey",
+     "playerId": 2571750,
+     "pos": "K",
+     "proTeam": "DAL",
+     "opponent": "TEN",
+     "points": 10,
+     "started": true,
+     "stats": {
+      "patMade": 6,
+      "fg40_49": 1
+     }
+    },
+    {
+     "slot": "DEF",
+     "name": "49ers",
+     "playerId": 100029,
+     "pos": "DEF",
+     "proTeam": "",
+     "opponent": "MIN",
+     "points": 17,
+     "started": true,
+     "stats": {
+      "defPtsAllowed": 10,
+      "defSack": 1,
+      "defInt": 1,
+      "defFumRec": 1,
+      "defTD": 1
+     }
+    },
+    {
+     "slot": "BN",
+     "name": "J. Daniels",
+     "playerId": 2572564,
+     "pos": "QB",
+     "proTeam": "WAS",
+     "opponent": "CIN",
+     "points": 15.56,
+     "started": false,
+     "stats": {
+      "passYds": 289,
+      "rushYds": 55
+     }
+    },
+    {
+     "slot": "BN",
+     "name": "C. Douglas",
+     "playerId": 900013296,
+     "pos": "WR",
+     "proTeam": "MIA",
+     "opponent": "@BUF",
+     "points": 5,
+     "started": false,
+     "stats": {
+      "rec": 2,
+      "recYds": 30
+     }
+    },
+    {
+     "slot": "BN",
+     "name": "K. Concepcion Jr.",
+     "playerId": 900013298,
+     "pos": "WR",
+     "proTeam": "CLE",
+     "opponent": "",
+     "points": 0,
+     "started": false,
+     "stats": {}
+    },
+    {
+     "slot": "BN",
+     "name": "K. Black",
+     "playerId": 900013414,
+     "pos": "RB",
+     "proTeam": "SF",
+     "opponent": "MIN",
+     "points": 2.5,
+     "started": false,
+     "stats": {
+      "rushYds": 8,
+      "rec": 1,
+      "recYds": 7
+     }
+    },
+    {
+     "slot": "BN",
+     "name": "T. Hockenson",
+     "playerId": 2562378,
+     "pos": "TE",
+     "proTeam": "MIN",
+     "opponent": "@SF",
+     "points": 11.5,
+     "started": false,
+     "stats": {
+      "rec": 6,
+      "recYds": 55
+     }
+    },
+    {
+     "slot": "BN",
+     "name": "W. Robinson",
+     "playerId": 2568012,
+     "pos": "WR",
+     "proTeam": "TEN",
+     "opponent": "@DAL",
+     "points": 0,
+     "started": false,
+     "stats": {}
+    },
+    {
+     "slot": "BN",
+     "name": "Seahawks",
+     "playerId": 100030,
+     "pos": "DEF",
+     "proTeam": "",
+     "opponent": "",
+     "points": 0,
+     "started": false,
+     "stats": {}
+    }
+   ]
+  },
+  "away": {
+   "teamId": 1,
+   "name": "Dimmy",
+   "total": 104.16,
+   "players": [
+    {
+     "slot": "QB",
+     "name": "P. Mahomes",
+     "playerId": 2558125,
+     "pos": "QB",
+     "proTeam": "KC",
+     "opponent": "ARI",
+     "points": 24.46,
+     "started": true,
+     "stats": {
+      "passYds": 324,
+      "passTD": 3
+     }
+    },
+    {
+     "slot": "RB",
+     "name": "J. Coleman",
+     "playerId": 900013345,
+     "pos": "RB",
+     "proTeam": "DEN",
+     "opponent": "LV",
+     "points": 34.9,
+     "started": true,
+     "stats": {
+      "rushYds": 111,
+      "rushTD": 3,
+      "rec": 4,
+      "recYds": 18
+     }
+    },
+    {
+     "slot": "RB",
+     "name": "T. Pollard",
+     "playerId": 2562699,
+     "pos": "RB",
+     "proTeam": "TEN",
+     "opponent": "@DAL",
+     "points": 11,
+     "started": true,
+     "stats": {
+      "rushYds": 110
+     }
+    },
+    {
+     "slot": "WR",
+     "name": "L. Burden III",
+     "playerId": 2574004,
+     "pos": "WR",
+     "proTeam": "CHI",
+     "opponent": "NO",
+     "points": 3.3,
+     "started": true,
+     "stats": {
+      "rushYds": 3,
+      "rec": 2,
+      "recYds": 10
+     }
+    },
+    {
+     "slot": "WR",
+     "name": "R. Rice",
+     "playerId": 2569921,
+     "pos": "WR",
+     "proTeam": "KC",
+     "opponent": "ARI",
+     "points": 11.3,
+     "started": true,
+     "stats": {
+      "rec": 6,
+      "recYds": 53
+     }
+    },
+    {
+     "slot": "TE",
+     "name": "M. Andrews",
+     "playerId": 2560957,
+     "pos": "TE",
+     "proTeam": "BAL",
+     "opponent": "@CAR",
+     "points": 3.4,
+     "started": true,
+     "stats": {
+      "rec": 2,
+      "recYds": 14
+     }
+    },
+    {
+     "slot": "W/R",
+     "name": "E. Egbuka",
+     "playerId": 2574585,
+     "pos": "WR",
+     "proTeam": "TB",
+     "opponent": "@DET",
+     "points": 3.8,
+     "started": true,
+     "stats": {
+      "rec": 2,
+      "recYds": 18
+     }
+    },
+    {
+     "slot": "K",
+     "name": "C. Dicker",
+     "playerId": 2568435,
+     "pos": "K",
+     "proTeam": "LAC",
+     "opponent": "NYJ",
+     "points": 8,
+     "started": true,
+     "stats": {
+      "patMade": 3,
+      "fg50": 1
+     }
+    },
+    {
+     "slot": "DEF",
+     "name": "Lions",
+     "playerId": 100010,
+     "pos": "DEF",
+     "proTeam": "",
+     "opponent": "TB",
+     "points": 4,
+     "started": true,
+     "stats": {
+      "defPtsAllowed": 21,
+      "defSack": 4
+     }
+    },
+    {
+     "slot": "BN",
+     "name": "J. Brooks",
+     "playerId": 2571883,
+     "pos": "RB",
+     "proTeam": "CAR",
+     "opponent": "BAL",
+     "points": 0,
+     "started": false,
+     "stats": {}
+    },
+    {
+     "slot": "BN",
+     "name": "W. Marks",
+     "playerId": 2574174,
+     "pos": "RB",
+     "proTeam": "HOU",
+     "opponent": "IND",
+     "points": 0,
+     "started": false,
+     "stats": {}
+    },
+    {
+     "slot": "BN",
+     "name": "H. Fannin Jr.",
+     "playerId": 2574043,
+     "pos": "TE",
+     "proTeam": "CLE",
+     "opponent": "",
+     "points": 0,
+     "started": false,
+     "stats": {}
+    },
+    {
+     "slot": "BN",
+     "name": "Q. Judkins",
+     "playerId": 2574053,
+     "pos": "RB",
+     "proTeam": "CLE",
+     "opponent": "",
+     "points": 0,
+     "started": false,
+     "stats": {}
+    },
+    {
+     "slot": "BN",
+     "name": "T. Shough",
+     "playerId": 2574406,
+     "pos": "QB",
+     "proTeam": "NO",
+     "opponent": "@CHI",
+     "points": 10.28,
+     "started": false,
+     "stats": {
+      "passYds": 222,
+      "passTD": 1,
+      "passInt": 1,
+      "rushYds": 34
+     }
+    },
+    {
+     "slot": "BN",
+     "name": "J. Myers",
+     "playerId": 2553112,
+     "pos": "K",
+     "proTeam": "SEA",
+     "opponent": "",
+     "points": 0,
+     "started": false,
+     "stats": {}
+    },
+    {
+     "slot": "BN",
+     "name": "J. Mason",
+     "playerId": 2569257,
+     "pos": "RB",
+     "proTeam": "MIN",
+     "opponent": "@SF",
+     "points": 4.7,
+     "started": false,
+     "stats": {
+      "rushYds": 38,
+      "rec": 1,
+      "recYds": -1
+     }
+    },
+    {
+     "slot": "BN",
+     "name": "D. Achane",
+     "playerId": 2570062,
+     "pos": "RB",
+     "proTeam": "MIA",
+     "opponent": "@BUF",
+     "points": 0,
+     "started": false,
+     "stats": {}
+    }
+   ]
+  }
+ },
+ {
+  "id": "2026-11-2-9",
+  "season": 2026,
+  "week": 11,
+  "home": {
+   "teamId": 9,
+   "name": "Paho",
+   "total": 81.2,
+   "players": [
+    {
+     "slot": "QB",
+     "name": "J. Burrow",
+     "playerId": 2563722,
+     "pos": "QB",
+     "proTeam": "CIN",
+     "opponent": "@WAS",
+     "points": 18.4,
+     "started": true,
+     "stats": {
+      "passYds": 300,
+      "passTD": 2,
+      "rushYds": -1
+     }
+    },
+    {
+     "slot": "RB",
+     "name": "D. Swift",
+     "playerId": 2563965,
+     "pos": "RB",
+     "proTeam": "CHI",
+     "opponent": "NO",
+     "points": 10.9,
+     "started": true,
+     "stats": {
+      "rushYds": 51,
+      "rec": 2,
+      "recYds": 8,
+      "recTD": 1,
+      "fum": 1
+     }
+    },
+    {
+     "slot": "RB",
+     "name": "J. Warren",
+     "playerId": 2568493,
+     "pos": "RB",
+     "proTeam": "PIT",
+     "opponent": "@PHI",
+     "points": 4.9,
+     "started": true,
+     "stats": {
+      "rushYds": 28,
+      "rec": 2,
+      "recYds": 1
+     }
+    },
+    {
+     "slot": "WR",
+     "name": "Z. Flowers",
+     "playerId": 2569573,
+     "pos": "WR",
+     "proTeam": "BAL",
+     "opponent": "@CAR",
+     "points": 16.4,
+     "started": true,
+     "stats": {
+      "rushYds": -13,
+      "rec": 8,
+      "recYds": 97
+     }
+    },
+    {
+     "slot": "WR",
+     "name": "G. Wilson",
+     "playerId": 2568048,
+     "pos": "WR",
+     "proTeam": "NYJ",
+     "opponent": "@LAC",
+     "points": 6.9,
+     "started": true,
+     "stats": {
+      "rec": 3,
+      "recYds": 39
+     }
+    },
+    {
+     "slot": "TE",
+     "name": "S. LaPorta",
+     "playerId": 2569726,
+     "pos": "TE",
+     "proTeam": "DET",
+     "opponent": "TB",
+     "points": 9.2,
+     "started": true,
+     "stats": {
+      "rec": 3,
+      "recYds": 62
+     }
+    },
+    {
+     "slot": "W/R",
+     "name": "R. Odunze",
+     "playerId": 2571907,
+     "pos": "WR",
+     "proTeam": "CHI",
+     "opponent": "NO",
+     "points": 8.5,
+     "started": true,
+     "stats": {
+      "rec": 4,
+      "recYds": 45
+     }
+    },
+    {
+     "slot": "K",
+     "name": "K. Fairbairn",
+     "playerId": 2556521,
+     "pos": "K",
+     "proTeam": "HOU",
+     "opponent": "IND",
+     "points": 6,
+     "started": true,
+     "stats": {
+      "patMade": 3,
+      "fg20_29": 1
+     }
+    },
+    {
+     "slot": "DEF",
+     "name": "Vikings",
+     "playerId": 100020,
+     "pos": "DEF",
+     "proTeam": "",
+     "opponent": "@SF",
+     "points": 0,
+     "started": true,
+     "stats": {
+      "defPtsAllowed": 29,
+      "defSack": 1
+     }
+    },
+    {
+     "slot": "BN",
+     "name": "X. Hutchinson",
+     "playerId": 900010218,
+     "pos": "WR",
+     "proTeam": "HOU",
+     "opponent": "IND",
+     "points": 3.3,
+     "started": false,
+     "stats": {
+      "rec": 2,
+      "recYds": 13
+     }
+    },
+    {
+     "slot": "BN",
+     "name": "M. Wilson",
+     "playerId": 2570224,
+     "pos": "WR",
+     "proTeam": "ARI",
+     "opponent": "@KC",
+     "points": 0,
+     "started": false,
+     "stats": {}
+    },
+    {
+     "slot": "BN",
+     "name": "B. Thomas Jr.",
+     "playerId": 2572162,
+     "pos": "WR",
+     "proTeam": "JAX",
+     "opponent": "@NYG",
+     "points": 8.8,
+     "started": false,
+     "stats": {
+      "rec": 1,
+      "recYds": 18,
+      "recTD": 1
+     }
+    },
+    {
+     "slot": "BN",
+     "name": "T. Ferguson",
+     "playerId": 900012487,
+     "pos": "TE",
+     "proTeam": "LAR",
+     "opponent": "",
+     "points": 0,
+     "started": false,
+     "stats": {}
+    },
+    {
+     "slot": "BN",
+     "name": "D. Stribling",
+     "playerId": 900013417,
+     "pos": "WR",
+     "proTeam": "SF",
+     "opponent": "MIN",
+     "points": 0,
+     "started": false,
+     "stats": {}
+    },
+    {
+     "slot": "BN",
+     "name": "D. Douglas",
+     "playerId": 2570119,
+     "pos": "WR",
+     "proTeam": "NE",
+     "opponent": "",
+     "points": 0,
+     "started": false,
+     "stats": {}
+    },
+    {
+     "slot": "BN",
+     "name": "Z. Charbonnet",
+     "playerId": 2570335,
+     "pos": "RB",
+     "proTeam": "SEA",
+     "opponent": "",
+     "points": 0,
+     "started": false,
+     "stats": {}
+    },
+    {
+     "slot": "BN",
+     "name": "Commanders",
+     "playerId": 100032,
+     "pos": "DEF",
+     "proTeam": "",
+     "opponent": "CIN",
+     "points": 4,
+     "started": false,
+     "stats": {
+      "defPtsAllowed": 20,
+      "defSack": 3
+     }
+    }
+   ]
+  },
+  "away": {
+   "teamId": 2,
+   "name": "Thomo",
+   "total": 120.12,
+   "players": [
+    {
+     "slot": "QB",
+     "name": "C. Ward",
+     "playerId": 2574164,
+     "pos": "QB",
+     "proTeam": "TEN",
+     "opponent": "@DAL",
+     "points": 18.72,
+     "started": true,
+     "stats": {
+      "passYds": 248,
+      "passTD": 2,
+      "rushYds": 3,
+      "rushTD": 1,
+      "fum": 1
+     }
+    },
+    {
+     "slot": "RB",
+     "name": "C. McCaffrey",
+     "playerId": 2557997,
+     "pos": "RB",
+     "proTeam": "SF",
+     "opponent": "MIN",
+     "points": 14.2,
+     "started": true,
+     "stats": {
+      "rushYds": 49,
+      "rushTD": 1,
+      "rec": 2,
+      "recYds": 13
+     }
+    },
+    {
+     "slot": "RB",
+     "name": "A. Jeanty",
+     "playerId": 2574298,
+     "pos": "RB",
+     "proTeam": "LV",
+     "opponent": "@DEN",
+     "points": 27.9,
+     "started": true,
+     "stats": {
+      "rushYds": 79,
+      "rec": 5,
+      "recYds": 90,
+      "recTD": 1
+     }
+    },
+    {
+     "slot": "WR",
+     "name": "N. Collins",
+     "playerId": 2566127,
+     "pos": "WR",
+     "proTeam": "HOU",
+     "opponent": "IND",
+     "points": 14.8,
+     "started": true,
+     "stats": {
+      "rec": 3,
+      "recYds": 58,
+      "recTD": 1
+     }
+    },
+    {
+     "slot": "WR",
+     "name": "J. Williams",
+     "playerId": 2567565,
+     "pos": "WR",
+     "proTeam": "DET",
+     "opponent": "TB",
+     "points": 19.3,
+     "started": true,
+     "stats": {
+      "rec": 4,
+      "recYds": 93,
+      "recTD": 1
+     }
+    },
+    {
+     "slot": "TE",
+     "name": "T. Warren",
+     "playerId": 2574204,
+     "pos": "TE",
+     "proTeam": "IND",
+     "opponent": "@HOU",
+     "points": 3.2,
+     "started": true,
+     "stats": {
+      "rec": 1,
+      "recYds": 22
+     }
+    },
+    {
+     "slot": "W/R",
+     "name": "J. Tyson",
+     "playerId": 900013281,
+     "pos": "WR",
+     "proTeam": "NO",
+     "opponent": "@CHI",
+     "points": 2,
+     "started": true,
+     "stats": {
+      "rushYds": 4,
+      "rec": 1,
+      "recYds": 6
+     }
+    },
+    {
+     "slot": "K",
+     "name": "S. Shrader",
+     "playerId": 2573175,
+     "pos": "K",
+     "proTeam": "IND",
+     "opponent": "@HOU",
+     "points": 3,
+     "started": true,
+     "stats": {
+      "fg30_39": 1,
+      "fgMiss50": 2
+     }
+    },
+    {
+     "slot": "DEF",
+     "name": "Texans",
+     "playerId": 100013,
+     "pos": "DEF",
+     "proTeam": "",
+     "opponent": "IND",
+     "points": 17,
+     "started": true,
+     "stats": {
+      "defPtsAllowed": 3,
+      "defSack": 2,
+      "defInt": 1,
+      "defSafety": 1,
+      "defBlock": 1
+     }
+    },
+    {
+     "slot": "BN",
+     "name": "O. Hampton",
+     "playerId": 2574514,
+     "pos": "RB",
+     "proTeam": "LAC",
+     "opponent": "NYJ",
+     "points": 10.3,
+     "started": false,
+     "stats": {
+      "rushYds": 89,
+      "rec": 1,
+      "recYds": 4
+     }
+    },
+    {
+     "slot": "BN",
+     "name": "K. Monangai",
+     "playerId": 2574015,
+     "pos": "RB",
+     "proTeam": "CHI",
+     "opponent": "NO",
+     "points": 1.8,
+     "started": false,
+     "stats": {
+      "rushYds": 18
+     }
+    },
+    {
+     "slot": "BN",
+     "name": "F. Mendoza",
+     "playerId": 900013269,
+     "pos": "QB",
+     "proTeam": "LV",
+     "opponent": "@DEN",
+     "points": 19.38,
+     "started": false,
+     "stats": {
+      "passYds": 267,
+      "passTD": 3,
+      "passInt": 1,
+      "rushYds": 22
+     }
+    },
+    {
+     "slot": "BN",
+     "name": "G. Bernard",
+     "playerId": 900013274,
+     "pos": "WR",
+     "proTeam": "PIT",
+     "opponent": "@PHI",
+     "points": 10,
+     "started": false,
+     "stats": {
+      "rec": 6,
+      "recYds": 40
+     }
+    },
+    {
+     "slot": "BN",
+     "name": "J. Conner",
+     "playerId": 2557978,
+     "pos": "RB",
+     "proTeam": "ARI",
+     "opponent": "@KC",
+     "points": 0,
+     "started": false,
+     "stats": {}
+    },
+    {
+     "slot": "BN",
+     "name": "L. Jackson",
+     "playerId": 2560757,
+     "pos": "QB",
+     "proTeam": "BAL",
+     "opponent": "@CAR",
+     "points": 0,
+     "started": false,
+     "stats": {}
+    },
+    {
+     "slot": "BN",
+     "name": "J. Meyers",
+     "playerId": 2562492,
+     "pos": "WR",
+     "proTeam": "JAX",
+     "opponent": "@NYG",
+     "points": 12.5,
+     "started": false,
+     "stats": {
+      "rec": 4,
+      "recYds": 85
+     }
+    },
+    {
+     "slot": "BN",
+     "name": "R. White",
+     "playerId": 2568315,
+     "pos": "RB",
+     "proTeam": "WAS",
+     "opponent": "CIN",
+     "points": 0,
+     "started": false,
+     "stats": {}
+    },
+    {
+     "slot": "BN",
+     "name": "I. Pacheco",
+     "playerId": 2567808,
+     "pos": "RB",
+     "proTeam": "DET",
+     "opponent": "TB",
+     "points": 0,
+     "started": false,
+     "stats": {}
+    }
+   ]
+  }
+ },
+ {
+  "id": "2026-11-4-8",
+  "season": 2026,
+  "week": 11,
+  "home": {
+   "teamId": 8,
+   "name": "Dalts",
+   "total": 87.56,
+   "players": [
+    {
+     "slot": "QB",
+     "name": "J. Allen",
+     "playerId": 2560955,
+     "pos": "QB",
+     "proTeam": "BUF",
+     "opponent": "MIA",
+     "points": 8.66,
+     "started": true,
+     "stats": {
+      "passYds": 304,
+      "passTD": 1,
+      "passInt": 2
+     }
+    },
+    {
+     "slot": "RB",
+     "name": "B. Tuten",
+     "playerId": 2574235,
+     "pos": "RB",
+     "proTeam": "JAX",
+     "opponent": "@NYG",
+     "points": 8.3,
+     "started": true,
+     "stats": {
+      "rushYds": 33,
+      "rec": 3,
+      "recYds": 20
+     }
+    },
+    {
+     "slot": "RB",
+     "name": "R. Dowdle",
+     "playerId": 2565295,
+     "pos": "RB",
+     "proTeam": "PIT",
+     "opponent": "@PHI",
+     "points": 7.4,
+     "started": true,
+     "stats": {
+      "rushYds": 15,
+      "rec": 4,
+      "recYds": 19
+     }
+    },
+    {
+     "slot": "WR",
+     "name": "A. St. Brown",
+     "playerId": 2566073,
+     "pos": "WR",
+     "proTeam": "DET",
+     "opponent": "TB",
+     "points": 14.7,
+     "started": true,
+     "stats": {
+      "rec": 5,
+      "recYds": 37,
+      "recTD": 1
+     }
+    },
+    {
+     "slot": "WR",
+     "name": "M. Nabers",
+     "playerId": 2572342,
+     "pos": "WR",
+     "proTeam": "NYG",
+     "opponent": "JAX",
+     "points": 18.5,
+     "started": true,
+     "stats": {
+      "rec": 7,
+      "recYds": 55,
+      "recTD": 1
+     }
+    },
+    {
+     "slot": "TE",
+     "name": "T. McBride",
+     "playerId": 2568117,
+     "pos": "TE",
+     "proTeam": "ARI",
+     "opponent": "@KC",
+     "points": 14.8,
+     "started": true,
+     "stats": {
+      "rushYds": 4,
+      "rec": 9,
+      "recYds": 54
+     }
+    },
+    {
+     "slot": "W/R",
+     "name": "P. Bryant",
+     "playerId": 900012492,
+     "pos": "WR",
+     "proTeam": "DEN",
+     "opponent": "LV",
+     "points": 6.2,
+     "started": true,
+     "stats": {
+      "rec": 3,
+      "recYds": 32
+     }
+    },
+    {
+     "slot": "K",
+     "name": "W. Reichard",
+     "playerId": 2572273,
+     "pos": "K",
+     "proTeam": "MIN",
+     "opponent": "@SF",
+     "points": 5,
+     "started": true,
+     "stats": {
+      "patMade": 1,
+      "fg40_49": 1,
+      "fgMiss50": 2
+     }
+    },
+    {
+     "slot": "DEF",
+     "name": "Jaguars",
+     "playerId": 100015,
+     "pos": "DEF",
+     "proTeam": "",
+     "opponent": "@NYG",
+     "points": 4,
+     "started": true,
+     "stats": {
+      "defPtsAllowed": 23,
+      "defSack": 1,
+      "defFumRec": 1
+     }
+    },
+    {
+     "slot": "BN",
+     "name": "K. Johnson",
+     "playerId": 2574496,
+     "pos": "RB",
+     "proTeam": "GB",
+     "opponent": "",
+     "points": 0,
+     "started": false,
+     "stats": {}
+    },
+    {
+     "slot": "BN",
+     "name": "T. Hill",
+     "playerId": 2556214,
+     "pos": "WR",
+     "proTeam": "",
+     "opponent": "",
+     "points": 0,
+     "started": false,
+     "stats": {}
+    },
+    {
+     "slot": "BN",
+     "name": "J. Jacobs",
+     "playerId": 2562377,
+     "pos": "RB",
+     "proTeam": "GB",
+     "opponent": "",
+     "points": 0,
+     "started": false,
+     "stats": {}
+    },
+    {
+     "slot": "BN",
+     "name": "K. Gainwell",
+     "playerId": 2566397,
+     "pos": "RB",
+     "proTeam": "TB",
+     "opponent": "@DET",
+     "points": 9.9,
+     "started": false,
+     "stats": {
+      "rushYds": 16,
+      "rec": 4,
+      "recYds": 43
+     }
+    },
+    {
+     "slot": "BN",
+     "name": "T. Allgeier",
+     "playerId": 2567232,
+     "pos": "RB",
+     "proTeam": "ARI",
+     "opponent": "@KC",
+     "points": 2.3,
+     "started": false,
+     "stats": {
+      "rushYds": 23
+     }
+    },
+    {
+     "slot": "BN",
+     "name": "A. Pierce",
+     "playerId": 2567715,
+     "pos": "WR",
+     "proTeam": "IND",
+     "opponent": "@HOU",
+     "points": 0,
+     "started": false,
+     "stats": {}
+    },
+    {
+     "slot": "BN",
+     "name": "C. Watson",
+     "playerId": 2567637,
+     "pos": "WR",
+     "proTeam": "GB",
+     "opponent": "",
+     "points": 0,
+     "started": false,
+     "stats": {}
+    }
+   ]
+  },
+  "away": {
+   "teamId": 4,
+   "name": "GinniVan Jefferson",
+   "total": 116.46,
+   "players": [
+    {
+     "slot": "QB",
+     "name": "J. Goff",
+     "playerId": 2555334,
+     "pos": "QB",
+     "proTeam": "DET",
+     "opponent": "TB",
+     "points": 19.86,
+     "started": true,
+     "stats": {
+      "passYds": 279,
+      "passTD": 2,
+      "rushYds": 12
+     }
+    },
+    {
+     "slot": "RB",
+     "name": "C. Brown",
+     "playerId": 2569642,
+     "pos": "RB",
+     "proTeam": "CIN",
+     "opponent": "@WAS",
+     "points": 8.6,
+     "started": true,
+     "stats": {
+      "rushYds": 6,
+      "rec": 5,
+      "recYds": 30
+     }
+    },
+    {
+     "slot": "RB",
+     "name": "O. Gordon II",
+     "playerId": 2574322,
+     "pos": "RB",
+     "proTeam": "MIA",
+     "opponent": "@BUF",
+     "points": 8.7,
+     "started": true,
+     "stats": {
+      "rushYds": 69,
+      "rec": 2,
+      "recYds": -2
+     }
+    },
+    {
+     "slot": "WR",
+     "name": "J. Waddle",
+     "playerId": 2566292,
+     "pos": "WR",
+     "proTeam": "DEN",
+     "opponent": "LV",
+     "points": 9.1,
+     "started": true,
+     "stats": {
+      "rec": 3,
+      "recYds": 61
+     }
+    },
+    {
+     "slot": "WR",
+     "name": "D. Moore",
+     "playerId": 2560813,
+     "pos": "WR",
+     "proTeam": "BUF",
+     "opponent": "MIA",
+     "points": 23.1,
+     "started": true,
+     "stats": {
+      "rec": 8,
+      "recYds": 91,
+      "recTD": 1
+     }
+    },
+    {
+     "slot": "TE",
+     "name": "T. Kelce",
+     "playerId": 2540258,
+     "pos": "TE",
+     "proTeam": "KC",
+     "opponent": "ARI",
+     "points": 25.4,
+     "started": true,
+     "stats": {
+      "rec": 6,
+      "recYds": 74,
+      "recTD": 2
+     }
+    },
+    {
+     "slot": "W/R",
+     "name": "J. Taylor",
+     "playerId": 2564148,
+     "pos": "RB",
+     "proTeam": "IND",
+     "opponent": "@HOU",
+     "points": 6.7,
+     "started": true,
+     "stats": {
+      "rushYds": 21,
+      "rec": 4,
+      "recYds": 6
+     }
+    },
+    {
+     "slot": "K",
+     "name": "C. Santos",
+     "playerId": 2550636,
+     "pos": "K",
+     "proTeam": "CHI",
+     "opponent": "NO",
+     "points": 7,
+     "started": true,
+     "stats": {
+      "patMade": 1,
+      "patMiss": 1,
+      "fg30_39": 1,
+      "fg40_49": 1
+     }
+    },
+    {
+     "slot": "DEF",
+     "name": "Panthers",
+     "playerId": 100004,
+     "pos": "DEF",
+     "proTeam": "",
+     "opponent": "BAL",
+     "points": 8,
+     "started": true,
+     "stats": {
+      "defPtsAllowed": 31,
+      "defSack": 2,
+      "defInt": 1,
+      "defFumRec": 1
+     }
+    },
+    {
+     "slot": "BN",
+     "name": "X. Worthy",
+     "playerId": 2572186,
+     "pos": "WR",
+     "proTeam": "KC",
+     "opponent": "ARI",
+     "points": 11.8,
+     "started": false,
+     "stats": {
+      "rec": 2,
+      "recYds": 38,
+      "recTD": 1
+     }
+    },
+    {
+     "slot": "BN",
+     "name": "M. Lemon",
+     "playerId": 900013294,
+     "pos": "WR",
+     "proTeam": "PHI",
+     "opponent": "PIT",
+     "points": 1.3,
+     "started": false,
+     "stats": {
+      "rec": 1,
+      "recYds": 3
+     }
+    },
+    {
+     "slot": "BN",
+     "name": "M. Stafford",
+     "playerId": 79860,
+     "pos": "QB",
+     "proTeam": "LAR",
+     "opponent": "",
+     "points": 0,
+     "started": false,
+     "stats": {}
+    },
+    {
+     "slot": "BN",
+     "name": "D. Metcalf",
+     "playerId": 2562685,
+     "pos": "WR",
+     "proTeam": "PIT",
+     "opponent": "@PHI",
+     "points": 1.2,
+     "started": false,
+     "stats": {
+      "rec": 1,
+      "recYds": 2
+     }
+    },
+    {
+     "slot": "BN",
+     "name": "D. Samuel Sr.",
+     "playerId": 2562721,
+     "pos": "WR",
+     "proTeam": "SF",
+     "opponent": "MIN",
+     "points": 7.7,
+     "started": false,
+     "stats": {
+      "rushYds": 27,
+      "rec": 3,
+      "recYds": 20
+     }
+    },
+    {
+     "slot": "BN",
+     "name": "P. Nacua",
+     "playerId": 2570026,
+     "pos": "WR",
+     "proTeam": "LAR",
+     "opponent": "",
+     "points": 0,
+     "started": false,
+     "stats": {}
+    }
+   ]
+  }
+ },
+ {
+  "id": "2026-11-3-10",
+  "season": 2026,
+  "week": 11,
+  "home": {
+   "teamId": 10,
+   "name": "ChiChi",
+   "total": 128.04,
+   "players": [
+    {
+     "slot": "QB",
+     "name": "T. Lawrence",
+     "playerId": 2566163,
+     "pos": "QB",
+     "proTeam": "JAX",
+     "opponent": "@NYG",
+     "points": 9.24,
+     "started": true,
+     "stats": {
+      "passYds": 301,
+      "passTD": 1,
+      "passInt": 2,
+      "rushYds": 7
+     }
+    },
+    {
+     "slot": "RB",
+     "name": "J. Williams",
+     "playerId": 2566049,
+     "pos": "RB",
+     "proTeam": "DAL",
+     "opponent": "TEN",
+     "points": 24.1,
+     "started": true,
+     "stats": {
+      "rushYds": 67,
+      "rushTD": 1,
+      "rec": 3,
+      "recYds": 24,
+      "recTD": 1
+     }
+    },
+    {
+     "slot": "RB",
+     "name": "B. Irving",
+     "playerId": 2572546,
+     "pos": "RB",
+     "proTeam": "TB",
+     "opponent": "@DET",
+     "points": 19,
+     "started": true,
+     "stats": {
+      "rushYds": 68,
+      "rushTD": 1,
+      "rec": 3,
+      "recYds": 32
+     }
+    },
+    {
+     "slot": "WR",
+     "name": "C. Olave",
+     "playerId": 2567973,
+     "pos": "WR",
+     "proTeam": "NO",
+     "opponent": "@CHI",
+     "points": 19.2,
+     "started": true,
+     "stats": {
+      "rec": 9,
+      "recYds": 102
+     }
+    },
+    {
+     "slot": "WR",
+     "name": "T. Higgins",
+     "playerId": 2563731,
+     "pos": "WR",
+     "proTeam": "CIN",
+     "opponent": "@WAS",
+     "points": 12.3,
+     "started": true,
+     "stats": {
+      "rec": 2,
+      "recYds": 43,
+      "recTD": 1
+     }
+    },
+    {
+     "slot": "TE",
+     "name": "M. Mayer",
+     "playerId": 2570032,
+     "pos": "TE",
+     "proTeam": "LV",
+     "opponent": "@DEN",
+     "points": 1.4,
+     "started": true,
+     "stats": {
+      "rec": 1,
+      "recYds": 4
+     }
+    },
+    {
+     "slot": "W/R",
+     "name": "G. Pickens",
+     "playerId": 2568159,
+     "pos": "WR",
+     "proTeam": "DAL",
+     "opponent": "TEN",
+     "points": 23.8,
+     "started": true,
+     "stats": {
+      "rushYds": 6,
+      "rec": 7,
+      "recYds": 102,
+      "recTD": 1
+     }
+    },
+    {
+     "slot": "K",
+     "name": "C. Boswell",
+     "playerId": 2550545,
+     "pos": "K",
+     "proTeam": "PIT",
+     "opponent": "@PHI",
+     "points": 13,
+     "started": true,
+     "stats": {
+      "patMade": 1,
+      "fg20_29": 1,
+      "fg40_49": 1,
+      "fg50": 1
+     }
+    },
+    {
+     "slot": "DEF",
+     "name": "Steelers",
+     "playerId": 100027,
+     "pos": "DEF",
+     "proTeam": "",
+     "opponent": "@PHI",
+     "points": 6,
+     "started": true,
+     "stats": {
+      "defPtsAllowed": 19,
+      "defSack": 3
+     }
+    },
+    {
+     "slot": "BN",
+     "name": "B. Corum",
+     "playerId": 2572189,
+     "pos": "RB",
+     "proTeam": "LAR",
+     "opponent": "",
+     "points": 0,
+     "started": false,
+     "stats": {}
+    },
+    {
+     "slot": "BN",
+     "name": "B. Bowers",
+     "playerId": 2572219,
+     "pos": "TE",
+     "proTeam": "LV",
+     "opponent": "@DEN",
+     "points": 0,
+     "started": false,
+     "stats": {}
+    },
+    {
+     "slot": "BN",
+     "name": "M. Golden",
+     "playerId": 2574130,
+     "pos": "WR",
+     "proTeam": "GB",
+     "opponent": "",
+     "points": 0,
+     "started": false,
+     "stats": {}
+    },
+    {
+     "slot": "BN",
+     "name": "A. Williams",
+     "playerId": 900013301,
+     "pos": "WR",
+     "proTeam": "WAS",
+     "opponent": "CIN",
+     "points": 21.2,
+     "started": false,
+     "stats": {
+      "rec": 9,
+      "recYds": 122
+     }
+    },
+    {
+     "slot": "BN",
+     "name": "Buccaneers",
+     "playerId": 100031,
+     "pos": "DEF",
+     "proTeam": "",
+     "opponent": "@DET",
+     "points": 0,
+     "started": false,
+     "stats": {
+      "defPtsAllowed": 31,
+      "defSack": 1
+     }
+    }
+   ]
+  },
+  "away": {
+   "teamId": 3,
+   "name": "De'Aaron Cronin",
+   "total": 75.1,
+   "players": [
+    {
+     "slot": "QB",
+     "name": "J. Johnson",
+     "playerId": 900000260,
+     "pos": "QB",
+     "proTeam": "ARI",
+     "opponent": "@KC",
+     "points": 9.2,
+     "started": true,
+     "stats": {
+      "passYds": 155,
+      "passTD": 1,
+      "rushYds": 5
+     }
+    },
+    {
+     "slot": "RB",
+     "name": "D. Montgomery",
+     "playerId": 2562502,
+     "pos": "RB",
+     "proTeam": "HOU",
+     "opponent": "IND",
+     "points": 15.4,
+     "started": true,
+     "stats": {
+      "rushYds": 107,
+      "rec": 3,
+      "recYds": 17
+     }
+    },
+    {
+     "slot": "RB",
+     "name": "A. Jones Sr.",
+     "playerId": 2558116,
+     "pos": "RB",
+     "proTeam": "MIN",
+     "opponent": "@SF",
+     "points": 11.3,
+     "started": true,
+     "stats": {
+      "rushYds": 30,
+      "rushTD": 1,
+      "rec": 1,
+      "recYds": 13
+     }
+    },
+    {
+     "slot": "WR",
+     "name": "J. Jefferson",
+     "playerId": 2564556,
+     "pos": "WR",
+     "proTeam": "MIN",
+     "opponent": "@SF",
+     "points": 12.7,
+     "started": true,
+     "stats": {
+      "rushYds": 1,
+      "rec": 7,
+      "recYds": 86,
+      "fum": 1
+     }
+    },
+    {
+     "slot": "WR",
+     "name": "K. Coleman",
+     "playerId": 2571859,
+     "pos": "WR",
+     "proTeam": "BUF",
+     "opponent": "MIA",
+     "points": 3.7,
+     "started": true,
+     "stats": {
+      "rec": 2,
+      "recYds": 17
+     }
+    },
+    {
+     "slot": "TE",
+     "name": "D. Goedert",
+     "playerId": 2560995,
+     "pos": "TE",
+     "proTeam": "PHI",
+     "opponent": "PIT",
+     "points": 4.8,
+     "started": true,
+     "stats": {
+      "rec": 1,
+      "recYds": 38
+     }
+    },
+    {
+     "slot": "W/R",
+     "name": "C. Sutton",
+     "playerId": 2560888,
+     "pos": "WR",
+     "proTeam": "DEN",
+     "opponent": "LV",
+     "points": 0,
+     "started": true,
+     "stats": {}
+    },
+    {
+     "slot": "K",
+     "name": "E. McPherson",
+     "playerId": 2565953,
+     "pos": "K",
+     "proTeam": "CIN",
+     "opponent": "@WAS",
+     "points": 10,
+     "started": true,
+     "stats": {
+      "patMade": 2,
+      "fg30_39": 1,
+      "fg50": 1
+     }
+    },
+    {
+     "slot": "DEF",
+     "name": "Cowboys",
+     "playerId": 100008,
+     "pos": "DEF",
+     "proTeam": "",
+     "opponent": "TEN",
+     "points": 8,
+     "started": true,
+     "stats": {
+      "defPtsAllowed": 30,
+      "defSack": 5,
+      "defFumRec": 1
+     }
+    },
+    {
+     "slot": "BN",
+     "name": "J. Reed",
+     "playerId": 2569765,
+     "pos": "WR",
+     "proTeam": "GB",
+     "opponent": "",
+     "points": 0,
+     "started": false,
+     "stats": {}
+    },
+    {
+     "slot": "BN",
+     "name": "D. Kincaid",
+     "playerId": 2569594,
+     "pos": "TE",
+     "proTeam": "BUF",
+     "opponent": "MIA",
+     "points": 0,
+     "started": false,
+     "stats": {}
+    },
+    {
+     "slot": "BN",
+     "name": "D. Maye",
+     "playerId": 2572294,
+     "pos": "QB",
+     "proTeam": "NE",
+     "opponent": "",
+     "points": 0,
+     "started": false,
+     "stats": {}
+    },
+    {
+     "slot": "BN",
+     "name": "R. Harvey",
+     "playerId": 2574090,
+     "pos": "RB",
+     "proTeam": "DEN",
+     "opponent": "LV",
+     "points": 0,
+     "started": false,
+     "stats": {}
+    },
+    {
+     "slot": "BN",
+     "name": "E. Pineiro",
+     "playerId": 2560842,
+     "pos": "K",
+     "proTeam": "SF",
+     "opponent": "MIN",
+     "points": 5,
+     "started": false,
+     "stats": {
+      "patMade": 5
+     }
+    },
+    {
+     "slot": "BN",
+     "name": "T. McLaurin",
+     "playerId": 2562489,
+     "pos": "WR",
+     "proTeam": "WAS",
+     "opponent": "CIN",
+     "points": 0,
+     "started": false,
+     "stats": {}
+    },
+    {
+     "slot": "BN",
+     "name": "J. Hurts",
+     "playerId": 2564832,
+     "pos": "QB",
+     "proTeam": "PHI",
+     "opponent": "PIT",
+     "points": 0,
+     "started": false,
+     "stats": {}
+    },
+    {
+     "slot": "BN",
+     "name": "B. Robinson",
+     "playerId": 2569558,
+     "pos": "RB",
+     "proTeam": "ATL",
+     "opponent": "",
+     "points": 0,
+     "started": false,
+     "stats": {}
+    },
+    {
+     "slot": "BN",
+     "name": "J. Addison",
+     "playerId": 2570074,
+     "pos": "WR",
+     "proTeam": "MIN",
+     "opponent": "@SF",
+     "points": 0,
+     "started": false,
+     "stats": {}
+    }
+   ]
+  }
+ },
+ {
+  "id": "2026-11-7-12",
+  "season": 2026,
+  "week": 11,
+  "home": {
+   "teamId": 12,
+   "name": "Lucky Bison",
+   "total": 116.24,
+   "players": [
+    {
+     "slot": "QB",
+     "name": "C. Williams",
+     "playerId": 2571913,
+     "pos": "QB",
+     "proTeam": "CHI",
+     "opponent": "NO",
+     "points": 12.34,
+     "started": true,
+     "stats": {
+      "passYds": 181,
+      "passTD": 2,
+      "passInt": 1,
+      "rushYds": 11
+     }
+    },
+    {
+     "slot": "RB",
+     "name": "E. Johnson",
+     "playerId": 900013337,
+     "pos": "RB",
+     "proTeam": "KC",
+     "opponent": "ARI",
+     "points": 24.3,
+     "started": true,
+     "stats": {
+      "rushYds": 105,
+      "rushTD": 1,
+      "rec": 4,
+      "recYds": 38
+     }
+    },
+    {
+     "slot": "RB",
+     "name": "C. Skattebo",
+     "playerId": 2574427,
+     "pos": "RB",
+     "proTeam": "NYG",
+     "opponent": "JAX",
+     "points": 4.8,
+     "started": true,
+     "stats": {
+      "rushYds": 34,
+      "rec": 3,
+      "recYds": 14,
+      "fum": 1
+     }
+    },
+    {
+     "slot": "WR",
+     "name": "M. Evans",
+     "playerId": 2543468,
+     "pos": "WR",
+     "proTeam": "SF",
+     "opponent": "MIN",
+     "points": 22.9,
+     "started": true,
+     "stats": {
+      "rec": 6,
+      "recYds": 109,
+      "recTD": 1
+     }
+    },
+    {
+     "slot": "WR",
+     "name": "P. Washington",
+     "playerId": 2569888,
+     "pos": "WR",
+     "proTeam": "JAX",
+     "opponent": "@NYG",
+     "points": 18.3,
+     "started": true,
+     "stats": {
+      "rec": 8,
+      "recYds": 103
+     }
+    },
+    {
+     "slot": "TE",
+     "name": "I. Likely",
+     "playerId": 2567283,
+     "pos": "TE",
+     "proTeam": "NYG",
+     "opponent": "JAX",
+     "points": 4.5,
+     "started": true,
+     "stats": {
+      "rec": 1,
+      "recYds": 35
+     }
+    },
+    {
+     "slot": "W/R",
+     "name": "R. Flournoy",
+     "playerId": 900011783,
+     "pos": "WR",
+     "proTeam": "DAL",
+     "opponent": "TEN",
+     "points": 2.1,
+     "started": true,
+     "stats": {
+      "rec": 1,
+      "recYds": 11
+     }
+    },
+    {
+     "slot": "K",
+     "name": "T. Bass",
+     "playerId": 2563596,
+     "pos": "K",
+     "proTeam": "BUF",
+     "opponent": "MIA",
+     "points": 18,
+     "started": true,
+     "stats": {
+      "patMade": 2,
+      "fg20_29": 1,
+      "fg40_49": 2,
+      "fg50": 1,
+      "fgMiss50": 1
+     }
+    },
+    {
+     "slot": "DEF",
+     "name": "Bills",
+     "playerId": 100003,
+     "pos": "DEF",
+     "proTeam": "",
+     "opponent": "MIA",
+     "points": 9,
+     "started": true,
+     "stats": {
+      "defPtsAllowed": 9,
+      "defSack": 2,
+      "defInt": 1
+     }
+    },
+    {
+     "slot": "BN",
+     "name": "D. Vele",
+     "playerId": 900011834,
+     "pos": "WR",
+     "proTeam": "NO",
+     "opponent": "@CHI",
+     "points": 14.6,
+     "started": false,
+     "stats": {
+      "rec": 7,
+      "recYds": 76
+     }
+    },
+    {
+     "slot": "BN",
+     "name": "J. Love",
+     "playerId": 900013287,
+     "pos": "RB",
+     "proTeam": "ARI",
+     "opponent": "@KC",
+     "points": 0,
+     "started": false,
+     "stats": {}
+    },
+    {
+     "slot": "BN",
+     "name": "D. Boston",
+     "playerId": 900013346,
+     "pos": "WR",
+     "proTeam": "CLE",
+     "opponent": "",
+     "points": 0,
+     "started": false,
+     "stats": {}
+    },
+    {
+     "slot": "BN",
+     "name": "S. McGowan",
+     "playerId": 900013424,
+     "pos": "RB",
+     "proTeam": "IND",
+     "opponent": "@HOU",
+     "points": 1.8,
+     "started": false,
+     "stats": {
+      "rushYds": 7,
+      "rec": 1,
+      "recYds": 1
+     }
+    },
+    {
+     "slot": "BN",
+     "name": "J. Love",
+     "playerId": 2564007,
+     "pos": "QB",
+     "proTeam": "GB",
+     "opponent": "",
+     "points": 0,
+     "started": false,
+     "stats": {}
+    },
+    {
+     "slot": "BN",
+     "name": "K. Walker III",
+     "playerId": 2568282,
+     "pos": "RB",
+     "proTeam": "KC",
+     "opponent": "ARI",
+     "points": 0,
+     "started": false,
+     "stats": {}
+    },
+    {
+     "slot": "BN",
+     "name": "Bears",
+     "playerId": 100005,
+     "pos": "DEF",
+     "proTeam": "",
+     "opponent": "NO",
+     "points": 18,
+     "started": false,
+     "stats": {
+      "defPtsAllowed": 13,
+      "defSack": 6,
+      "defInt": 1,
+      "defFumRec": 1,
+      "defSafety": 1
+     }
+    }
+   ]
+  },
+  "away": {
+   "teamId": 7,
+   "name": "Tinkle Van Ginkel",
+   "total": 129.2,
+   "players": [
+    {
+     "slot": "QB",
+     "name": "B. Purdy",
+     "playerId": 2568216,
+     "pos": "QB",
+     "proTeam": "SF",
+     "opponent": "MIN",
+     "points": 21.7,
+     "started": true,
+     "stats": {
+      "passYds": 255,
+      "passTD": 3
+     }
+    },
+    {
+     "slot": "RB",
+     "name": "J. Cook III",
+     "playerId": 2567328,
+     "pos": "RB",
+     "proTeam": "BUF",
+     "opponent": "MIA",
+     "points": 17.2,
+     "started": true,
+     "stats": {
+      "rushYds": 89,
+      "rushTD": 1,
+      "rec": 2,
+      "recYds": 3
+     }
+    },
+    {
+     "slot": "RB",
+     "name": "C. Hubbard",
+     "playerId": 2565899,
+     "pos": "RB",
+     "proTeam": "CAR",
+     "opponent": "BAL",
+     "points": 26,
+     "started": true,
+     "stats": {
+      "rushYds": 120,
+      "rushTD": 2
+     }
+    },
+    {
+     "slot": "WR",
+     "name": "T. Tucker",
+     "playerId": 2570059,
+     "pos": "WR",
+     "proTeam": "LV",
+     "opponent": "@DEN",
+     "points": 7,
+     "started": true,
+     "stats": {
+      "rec": 2,
+      "recYds": 50
+     }
+    },
+    {
+     "slot": "WR",
+     "name": "T. McMillan",
+     "playerId": 2573992,
+     "pos": "WR",
+     "proTeam": "CAR",
+     "opponent": "BAL",
+     "points": 19.1,
+     "started": true,
+     "stats": {
+      "rec": 6,
+      "recYds": 71,
+      "recTD": 1
+     }
+    },
+    {
+     "slot": "TE",
+     "name": "M. Gesicki",
+     "playerId": 2560994,
+     "pos": "TE",
+     "proTeam": "CIN",
+     "opponent": "@WAS",
+     "points": 12.7,
+     "started": true,
+     "stats": {
+      "rec": 5,
+      "recYds": 77
+     }
+    },
+    {
+     "slot": "W/R",
+     "name": "S. Diggs",
+     "playerId": 2552608,
+     "pos": "WR",
+     "proTeam": "WAS",
+     "opponent": "CIN",
+     "points": 8.5,
+     "started": true,
+     "stats": {
+      "rec": 4,
+      "recYds": 45
+     }
+    },
+    {
+     "slot": "K",
+     "name": "C. McLaughlin",
+     "playerId": 2563203,
+     "pos": "K",
+     "proTeam": "TB",
+     "opponent": "@DET",
+     "points": 3,
+     "started": true,
+     "stats": {
+      "patMade": 3
+     }
+    },
+    {
+     "slot": "DEF",
+     "name": "Broncos",
+     "playerId": 100009,
+     "pos": "DEF",
+     "proTeam": "",
+     "opponent": "LV",
+     "points": 14,
+     "started": true,
+     "stats": {
+      "defPtsAllowed": 24,
+      "defSack": 5,
+      "defInt": 1,
+      "defTD": 1
+     }
+    },
+    {
+     "slot": "BN",
+     "name": "J. Price",
+     "playerId": 900013286,
+     "pos": "RB",
+     "proTeam": "SEA",
+     "opponent": "",
+     "points": 0,
+     "started": false,
+     "stats": {}
+    },
+    {
+     "slot": "BN",
+     "name": "K. Allen",
+     "playerId": 2540154,
+     "pos": "WR",
+     "proTeam": "SF",
+     "opponent": "MIN",
+     "points": 6.8,
+     "started": false,
+     "stats": {
+      "rec": 3,
+      "recYds": 38
+     }
+    },
+    {
+     "slot": "BN",
+     "name": "A. Brown",
+     "playerId": 900005859,
+     "pos": "WR",
+     "proTeam": "NE",
+     "opponent": "",
+     "points": 0,
+     "started": false,
+     "stats": {}
+    },
+    {
+     "slot": "BN",
+     "name": "M. Pittman Jr.",
+     "playerId": 2564136,
+     "pos": "WR",
+     "proTeam": "PIT",
+     "opponent": "@PHI",
+     "points": 0,
+     "started": false,
+     "stats": {}
+    },
+    {
+     "slot": "BN",
+     "name": "R. Stevenson",
+     "playerId": 2566343,
+     "pos": "RB",
+     "proTeam": "NE",
+     "opponent": "",
+     "points": 0,
+     "started": false,
+     "stats": {}
+    },
+    {
+     "slot": "BN",
+     "name": "D. London",
+     "playerId": 2567250,
+     "pos": "WR",
+     "proTeam": "ATL",
+     "opponent": "",
+     "points": 0,
+     "started": false,
+     "stats": {}
+    },
+    {
+     "slot": "BN",
+     "name": "T. Kraft",
+     "playerId": 2569768,
+     "pos": "TE",
+     "proTeam": "GB",
+     "opponent": "",
+     "points": 0,
+     "started": false,
+     "stats": {}
+    }
+   ]
+  }
+ },
+ {
+  "id": "2026-11-5-11",
+  "season": 2026,
+  "week": 11,
+  "home": {
+   "teamId": 11,
+   "name": "Brownlowrowbottom",
+   "total": 115.7,
+   "players": [
+    {
+     "slot": "QB",
+     "name": "D. Prescott",
+     "playerId": 2555260,
+     "pos": "QB",
+     "proTeam": "DAL",
+     "opponent": "TEN",
+     "points": 35.9,
+     "started": true,
+     "stats": {
+      "passYds": 325,
+      "passTD": 4,
+      "rushYds": 9,
+      "rushTD": 1
+     }
+    },
+    {
+     "slot": "RB",
+     "name": "S. Barkley",
+     "playerId": 2560968,
+     "pos": "RB",
+     "proTeam": "PHI",
+     "opponent": "PIT",
+     "points": 13.5,
+     "started": true,
+     "stats": {
+      "rushYds": 75,
+      "rushTD": 1
+     }
+    },
+    {
+     "slot": "RB",
+     "name": "T. Etienne Jr.",
+     "playerId": 2566157,
+     "pos": "RB",
+     "proTeam": "NO",
+     "opponent": "@CHI",
+     "points": 7.6,
+     "started": true,
+     "stats": {
+      "rushYds": 76
+     }
+    },
+    {
+     "slot": "WR",
+     "name": "J. Downs",
+     "playerId": 2569861,
+     "pos": "WR",
+     "proTeam": "KC",
+     "opponent": "ARI",
+     "points": 9.9,
+     "started": true,
+     "stats": {
+      "rec": 4,
+      "recYds": 59
+     }
+    },
+    {
+     "slot": "WR",
+     "name": "C. Tate",
+     "playerId": 900013279,
+     "pos": "WR",
+     "proTeam": "TEN",
+     "opponent": "@DAL",
+     "points": 13.8,
+     "started": true,
+     "stats": {
+      "rec": 2,
+      "recYds": 58,
+      "recTD": 1
+     }
+    },
+    {
+     "slot": "TE",
+     "name": "C. Loveland",
+     "playerId": 2574014,
+     "pos": "TE",
+     "proTeam": "CHI",
+     "opponent": "NO",
+     "points": 11.9,
+     "started": true,
+     "stats": {
+      "rec": 3,
+      "recYds": 29,
+      "recTD": 1
+     }
+    },
+    {
+     "slot": "W/R",
+     "name": "D. Smith",
+     "playerId": 2566409,
+     "pos": "WR",
+     "proTeam": "PHI",
+     "opponent": "PIT",
+     "points": 9.1,
+     "started": true,
+     "stats": {
+      "rec": 5,
+      "recYds": 41
+     }
+    },
+    {
+     "slot": "K",
+     "name": "C. Little",
+     "playerId": 2572147,
+     "pos": "K",
+     "proTeam": "JAX",
+     "opponent": "@NYG",
+     "points": 13,
+     "started": true,
+     "stats": {
+      "fg20_29": 1,
+      "fg30_39": 2,
+      "fg40_49": 1
+     }
+    },
+    {
+     "slot": "DEF",
+     "name": "Chargers",
+     "playerId": 100028,
+     "pos": "DEF",
+     "proTeam": "",
+     "opponent": "NYJ",
+     "points": 1,
+     "started": true,
+     "stats": {
+      "defPtsAllowed": 27,
+      "defSack": 1
+     }
+    },
+    {
+     "slot": "BN",
+     "name": "T. Henderson",
+     "playerId": 2574374,
+     "pos": "RB",
+     "proTeam": "NE",
+     "opponent": "",
+     "points": 0,
+     "started": false,
+     "stats": {}
+    },
+    {
+     "slot": "BN",
+     "name": "J. Croskey-Merritt",
+     "playerId": 2574608,
+     "pos": "RB",
+     "proTeam": "WAS",
+     "opponent": "CIN",
+     "points": 15.7,
+     "started": false,
+     "stats": {
+      "rushYds": 54,
+      "rushTD": 1,
+      "rec": 2,
+      "recYds": 23
+     }
+    },
+    {
+     "slot": "BN",
+     "name": "O. Cooper Jr.",
+     "playerId": 900013276,
+     "pos": "WR",
+     "proTeam": "NYJ",
+     "opponent": "@LAC",
+     "points": 0,
+     "started": false,
+     "stats": {}
+    },
+    {
+     "slot": "BN",
+     "name": "M. Washington Jr.",
+     "playerId": 900013305,
+     "pos": "RB",
+     "proTeam": "LV",
+     "opponent": "@DEN",
+     "points": 4.2,
+     "started": false,
+     "stats": {
+      "rushYds": 42
+     }
+    },
+    {
+     "slot": "BN",
+     "name": "D. Adams",
+     "playerId": 2543495,
+     "pos": "WR",
+     "proTeam": "LAR",
+     "opponent": "",
+     "points": 0,
+     "started": false,
+     "stats": {}
+    },
+    {
+     "slot": "BN",
+     "name": "J. Hill",
+     "playerId": 2562407,
+     "pos": "RB",
+     "proTeam": "BAL",
+     "opponent": "@CAR",
+     "points": 16.6,
+     "started": false,
+     "stats": {
+      "rushYds": 69,
+      "rushTD": 1,
+      "rec": 4,
+      "recYds": 27,
+      "fum": 1
+     }
+    },
+    {
+     "slot": "BN",
+     "name": "B. Young",
+     "playerId": 2569606,
+     "pos": "QB",
+     "proTeam": "CAR",
+     "opponent": "BAL",
+     "points": 13.46,
+     "started": false,
+     "stats": {
+      "passYds": 254,
+      "passTD": 2,
+      "passInt": 1,
+      "rushYds": -2
+     }
+    },
+    {
+     "slot": "BN",
+     "name": "T. Dell",
+     "playerId": 2569813,
+     "pos": "WR",
+     "proTeam": "HOU",
+     "opponent": "IND",
+     "points": 5.7,
+     "started": false,
+     "stats": {
+      "rec": 3,
+      "recYds": 27
+     }
+    }
+   ]
+  },
+  "away": {
+   "teamId": 5,
+   "name": "Lavar Balls",
+   "total": 99.9,
+   "players": [
+    {
+     "slot": "QB",
+     "name": "B. Nix",
+     "playerId": 2572003,
+     "pos": "QB",
+     "proTeam": "DEN",
+     "opponent": "LV",
+     "points": 10,
+     "started": true,
+     "stats": {
+      "passYds": 225,
+      "passTD": 1,
+      "passInt": 1,
+      "rushYds": 5
+     }
+    },
+    {
+     "slot": "RB",
+     "name": "A. Kamara",
+     "playerId": 2558019,
+     "pos": "RB",
+     "proTeam": "NO",
+     "opponent": "@CHI",
+     "points": 7.2,
+     "started": true,
+     "stats": {
+      "rushYds": 1,
+      "rec": 1,
+      "recYds": 1,
+      "recTD": 1
+     }
+    },
+    {
+     "slot": "RB",
+     "name": "B. Hall",
+     "playerId": 2568030,
+     "pos": "RB",
+     "proTeam": "NYJ",
+     "opponent": "@LAC",
+     "points": 19,
+     "started": true,
+     "stats": {
+      "rushYds": 86,
+      "rec": 3,
+      "recYds": 14,
+      "recTD": 1
+     }
+    },
+    {
+     "slot": "WR",
+     "name": "L. McConkey",
+     "playerId": 2572477,
+     "pos": "WR",
+     "proTeam": "LAC",
+     "opponent": "NYJ",
+     "points": 20.7,
+     "started": true,
+     "stats": {
+      "rec": 5,
+      "recYds": 37,
+      "recTD": 2
+     }
+    },
+    {
+     "slot": "WR",
+     "name": "K. Shakir",
+     "playerId": 2567334,
+     "pos": "WR",
+     "proTeam": "BUF",
+     "opponent": "MIA",
+     "points": 15.3,
+     "started": true,
+     "stats": {
+      "rushYds": 2,
+      "rec": 5,
+      "recYds": 101
+     }
+    },
+    {
+     "slot": "TE",
+     "name": "B. Strange",
+     "playerId": 2569912,
+     "pos": "TE",
+     "proTeam": "JAX",
+     "opponent": "@NYG",
+     "points": 4.6,
+     "started": true,
+     "stats": {
+      "rec": 3,
+      "recYds": 16
+     }
+    },
+    {
+     "slot": "W/R",
+     "name": "M. Washington",
+     "playerId": 900011610,
+     "pos": "WR",
+     "proTeam": "MIA",
+     "opponent": "@BUF",
+     "points": 7.1,
+     "started": true,
+     "stats": {
+      "rushYds": 11,
+      "rec": 3,
+      "recYds": 30
+     }
+    },
+    {
+     "slot": "K",
+     "name": "J. Bates",
+     "playerId": 2571759,
+     "pos": "K",
+     "proTeam": "DET",
+     "opponent": "TB",
+     "points": 9,
+     "started": true,
+     "stats": {
+      "patMade": 4,
+      "fg50": 1,
+      "fgMiss50": 1
+     }
+    },
+    {
+     "slot": "DEF",
+     "name": "Chiefs",
+     "playerId": 100016,
+     "pos": "DEF",
+     "proTeam": "",
+     "opponent": "ARI",
+     "points": 7,
+     "started": true,
+     "stats": {
+      "defPtsAllowed": 7,
+      "defSack": 3
+     }
+    },
+    {
+     "slot": "BN",
+     "name": "B. Allen",
+     "playerId": 2572354,
+     "pos": "RB",
+     "proTeam": "NYJ",
+     "opponent": "@LAC",
+     "points": 9.4,
+     "started": false,
+     "stats": {
+      "rushYds": 75,
+      "rec": 1,
+      "recYds": 9
+     }
+    },
+    {
+     "slot": "BN",
+     "name": "M. Harrison Jr.",
+     "playerId": 2572411,
+     "pos": "WR",
+     "proTeam": "HOU",
+     "opponent": "IND",
+     "points": 0,
+     "started": false,
+     "stats": {}
+    },
+    {
+     "slot": "BN",
+     "name": "K. Cousins",
+     "playerId": 2532820,
+     "pos": "QB",
+     "proTeam": "MIN",
+     "opponent": "@SF",
+     "points": 5.9,
+     "started": false,
+     "stats": {
+      "passYds": 235,
+      "passInt": 1
+     }
+    },
+    {
+     "slot": "BN",
+     "name": "J. Dart",
+     "playerId": 2574419,
+     "pos": "QB",
+     "proTeam": "NYG",
+     "opponent": "JAX",
+     "points": 0,
+     "started": false,
+     "stats": {}
+    },
+    {
+     "slot": "BN",
+     "name": "K. Pitts Sr.",
+     "playerId": 2565830,
+     "pos": "TE",
+     "proTeam": "ATL",
+     "opponent": "",
+     "points": 0,
+     "started": false,
+     "stats": {}
+    },
+    {
+     "slot": "BN",
+     "name": "K. Williams",
+     "playerId": 2567862,
+     "pos": "RB",
+     "proTeam": "LAR",
+     "opponent": "",
+     "points": 0,
+     "started": false,
+     "stats": {}
+    },
+    {
+     "slot": "BN",
+     "name": "J. Smith-Njigba",
+     "playerId": 2570341,
+     "pos": "WR",
+     "proTeam": "SEA",
+     "opponent": "",
      "points": 0,
      "started": false,
      "stats": {}
