@@ -1111,6 +1111,107 @@
           "pointsAgainst": 1208.18
         }
       ]
+    },
+    {
+      "week": 12,
+      "standings": [
+        {
+          "teamId": 1,
+          "wins": 4,
+          "losses": 8,
+          "ties": 0,
+          "pointsFor": 1238.66,
+          "pointsAgainst": 1567.92
+        },
+        {
+          "teamId": 2,
+          "wins": 7,
+          "losses": 5,
+          "ties": 0,
+          "pointsFor": 1406.74,
+          "pointsAgainst": 1411.72
+        },
+        {
+          "teamId": 3,
+          "wins": 1,
+          "losses": 11,
+          "ties": 0,
+          "pointsFor": 1083.54,
+          "pointsAgainst": 1402.14
+        },
+        {
+          "teamId": 4,
+          "wins": 8,
+          "losses": 4,
+          "ties": 0,
+          "pointsFor": 1469.9,
+          "pointsAgainst": 1408.6
+        },
+        {
+          "teamId": 5,
+          "wins": 3,
+          "losses": 9,
+          "ties": 0,
+          "pointsFor": 1263.02,
+          "pointsAgainst": 1468.5
+        },
+        {
+          "teamId": 6,
+          "wins": 11,
+          "losses": 1,
+          "ties": 0,
+          "pointsFor": 1720.02,
+          "pointsAgainst": 1257.06
+        },
+        {
+          "teamId": 7,
+          "wins": 7,
+          "losses": 5,
+          "ties": 0,
+          "pointsFor": 1460.76,
+          "pointsAgainst": 1349.44
+        },
+        {
+          "teamId": 8,
+          "wins": 8,
+          "losses": 4,
+          "ties": 0,
+          "pointsFor": 1482.82,
+          "pointsAgainst": 1342.06
+        },
+        {
+          "teamId": 9,
+          "wins": 4,
+          "losses": 8,
+          "ties": 0,
+          "pointsFor": 1450.92,
+          "pointsAgainst": 1450.74
+        },
+        {
+          "teamId": 10,
+          "wins": 9,
+          "losses": 3,
+          "ties": 0,
+          "pointsFor": 1618.22,
+          "pointsAgainst": 1327.72
+        },
+        {
+          "teamId": 11,
+          "wins": 4,
+          "losses": 8,
+          "ties": 0,
+          "pointsFor": 1208.1,
+          "pointsAgainst": 1431.92
+        },
+        {
+          "teamId": 12,
+          "wins": 6,
+          "losses": 6,
+          "ties": 0,
+          "pointsFor": 1350.72,
+          "pointsAgainst": 1335.6
+        }
+      ]
     }
   ],
   "days": [
@@ -11798,6 +11899,1025 @@
           "ties": 0,
           "pointsFor": 1254.52,
           "pointsAgainst": 1208.18
+        }
+      ],
+      "live": []
+    },
+    {
+      "date": "2026-11-25",
+      "scheduleFromWeek": 12,
+      "pending": [],
+      "standings": [
+        {
+          "teamId": 1,
+          "wins": 4,
+          "losses": 7,
+          "ties": 0,
+          "pointsFor": 1160.7,
+          "pointsAgainst": 1401.48
+        },
+        {
+          "teamId": 2,
+          "wins": 7,
+          "losses": 4,
+          "ties": 0,
+          "pointsFor": 1283.52,
+          "pointsAgainst": 1280.18
+        },
+        {
+          "teamId": 3,
+          "wins": 1,
+          "losses": 10,
+          "ties": 0,
+          "pointsFor": 1037.1,
+          "pointsAgainst": 1310.9
+        },
+        {
+          "teamId": 4,
+          "wins": 7,
+          "losses": 4,
+          "ties": 0,
+          "pointsFor": 1342.48,
+          "pointsAgainst": 1312.4
+        },
+        {
+          "teamId": 5,
+          "wins": 2,
+          "losses": 9,
+          "ties": 0,
+          "pointsFor": 1171.78,
+          "pointsAgainst": 1422.06
+        },
+        {
+          "teamId": 6,
+          "wins": 10,
+          "losses": 1,
+          "ties": 0,
+          "pointsFor": 1567.98,
+          "pointsAgainst": 1141.62
+        },
+        {
+          "teamId": 7,
+          "wins": 7,
+          "losses": 4,
+          "ties": 0,
+          "pointsFor": 1329.24,
+          "pointsAgainst": 1215.92
+        },
+        {
+          "teamId": 8,
+          "wins": 8,
+          "losses": 3,
+          "ties": 0,
+          "pointsFor": 1367.38,
+          "pointsAgainst": 1190.02
+        },
+        {
+          "teamId": 9,
+          "wins": 3,
+          "losses": 8,
+          "ties": 0,
+          "pointsFor": 1284.48,
+          "pointsAgainst": 1372.78
+        },
+        {
+          "teamId": 10,
+          "wins": 8,
+          "losses": 3,
+          "ties": 0,
+          "pointsFor": 1484.7,
+          "pointsAgainst": 1196.2
+        },
+        {
+          "teamId": 11,
+          "wins": 3,
+          "losses": 8,
+          "ties": 0,
+          "pointsFor": 1076.56,
+          "pointsAgainst": 1308.7
+        },
+        {
+          "teamId": 12,
+          "wins": 6,
+          "losses": 5,
+          "ties": 0,
+          "pointsFor": 1254.52,
+          "pointsAgainst": 1208.18
+        }
+      ],
+      "live": []
+    },
+    {
+      "date": "2026-11-26",
+      "scheduleFromWeek": 13,
+      "pending": [],
+      "standings": [
+        {
+          "teamId": 1,
+          "wins": 4,
+          "losses": 7,
+          "ties": 0,
+          "pointsFor": 1160.7,
+          "pointsAgainst": 1401.48
+        },
+        {
+          "teamId": 2,
+          "wins": 7,
+          "losses": 4,
+          "ties": 0,
+          "pointsFor": 1283.52,
+          "pointsAgainst": 1280.18
+        },
+        {
+          "teamId": 3,
+          "wins": 1,
+          "losses": 10,
+          "ties": 0,
+          "pointsFor": 1037.1,
+          "pointsAgainst": 1310.9
+        },
+        {
+          "teamId": 4,
+          "wins": 7,
+          "losses": 4,
+          "ties": 0,
+          "pointsFor": 1342.48,
+          "pointsAgainst": 1312.4
+        },
+        {
+          "teamId": 5,
+          "wins": 2,
+          "losses": 9,
+          "ties": 0,
+          "pointsFor": 1171.78,
+          "pointsAgainst": 1422.06
+        },
+        {
+          "teamId": 6,
+          "wins": 10,
+          "losses": 1,
+          "ties": 0,
+          "pointsFor": 1567.98,
+          "pointsAgainst": 1141.62
+        },
+        {
+          "teamId": 7,
+          "wins": 7,
+          "losses": 4,
+          "ties": 0,
+          "pointsFor": 1329.24,
+          "pointsAgainst": 1215.92
+        },
+        {
+          "teamId": 8,
+          "wins": 8,
+          "losses": 3,
+          "ties": 0,
+          "pointsFor": 1367.38,
+          "pointsAgainst": 1190.02
+        },
+        {
+          "teamId": 9,
+          "wins": 3,
+          "losses": 8,
+          "ties": 0,
+          "pointsFor": 1284.48,
+          "pointsAgainst": 1372.78
+        },
+        {
+          "teamId": 10,
+          "wins": 8,
+          "losses": 3,
+          "ties": 0,
+          "pointsFor": 1484.7,
+          "pointsAgainst": 1196.2
+        },
+        {
+          "teamId": 11,
+          "wins": 3,
+          "losses": 8,
+          "ties": 0,
+          "pointsFor": 1076.56,
+          "pointsAgainst": 1308.7
+        },
+        {
+          "teamId": 12,
+          "wins": 6,
+          "losses": 5,
+          "ties": 0,
+          "pointsFor": 1254.52,
+          "pointsAgainst": 1208.18
+        }
+      ],
+      "live": [
+        {
+          "away": {
+            "teamId": 2,
+            "points": 0
+          },
+          "home": {
+            "teamId": 11,
+            "points": 0
+          },
+          "awayWinProb": 0.556
+        },
+        {
+          "away": {
+            "teamId": 9,
+            "points": 0
+          },
+          "home": {
+            "teamId": 1,
+            "points": 0
+          },
+          "awayWinProb": 0.619
+        },
+        {
+          "away": {
+            "teamId": 10,
+            "points": 0
+          },
+          "home": {
+            "teamId": 7,
+            "points": 2.4
+          },
+          "awayWinProb": 0.61
+        },
+        {
+          "away": {
+            "teamId": 6,
+            "points": 0
+          },
+          "home": {
+            "teamId": 8,
+            "points": 16.5
+          },
+          "awayWinProb": 0.561
+        },
+        {
+          "away": {
+            "teamId": 5,
+            "points": 16.5
+          },
+          "home": {
+            "teamId": 3,
+            "points": 0
+          },
+          "awayWinProb": 0.655
+        },
+        {
+          "away": {
+            "teamId": 12,
+            "points": 0
+          },
+          "home": {
+            "teamId": 4,
+            "points": 0
+          },
+          "awayWinProb": 0.52
+        }
+      ]
+    },
+    {
+      "date": "2026-11-27",
+      "scheduleFromWeek": 13,
+      "pending": [],
+      "standings": [
+        {
+          "teamId": 1,
+          "wins": 4,
+          "losses": 7,
+          "ties": 0,
+          "pointsFor": 1160.7,
+          "pointsAgainst": 1401.48
+        },
+        {
+          "teamId": 2,
+          "wins": 7,
+          "losses": 4,
+          "ties": 0,
+          "pointsFor": 1283.52,
+          "pointsAgainst": 1280.18
+        },
+        {
+          "teamId": 3,
+          "wins": 1,
+          "losses": 10,
+          "ties": 0,
+          "pointsFor": 1037.1,
+          "pointsAgainst": 1310.9
+        },
+        {
+          "teamId": 4,
+          "wins": 7,
+          "losses": 4,
+          "ties": 0,
+          "pointsFor": 1342.48,
+          "pointsAgainst": 1312.4
+        },
+        {
+          "teamId": 5,
+          "wins": 2,
+          "losses": 9,
+          "ties": 0,
+          "pointsFor": 1171.78,
+          "pointsAgainst": 1422.06
+        },
+        {
+          "teamId": 6,
+          "wins": 10,
+          "losses": 1,
+          "ties": 0,
+          "pointsFor": 1567.98,
+          "pointsAgainst": 1141.62
+        },
+        {
+          "teamId": 7,
+          "wins": 7,
+          "losses": 4,
+          "ties": 0,
+          "pointsFor": 1329.24,
+          "pointsAgainst": 1215.92
+        },
+        {
+          "teamId": 8,
+          "wins": 8,
+          "losses": 3,
+          "ties": 0,
+          "pointsFor": 1367.38,
+          "pointsAgainst": 1190.02
+        },
+        {
+          "teamId": 9,
+          "wins": 3,
+          "losses": 8,
+          "ties": 0,
+          "pointsFor": 1284.48,
+          "pointsAgainst": 1372.78
+        },
+        {
+          "teamId": 10,
+          "wins": 8,
+          "losses": 3,
+          "ties": 0,
+          "pointsFor": 1484.7,
+          "pointsAgainst": 1196.2
+        },
+        {
+          "teamId": 11,
+          "wins": 3,
+          "losses": 8,
+          "ties": 0,
+          "pointsFor": 1076.56,
+          "pointsAgainst": 1308.7
+        },
+        {
+          "teamId": 12,
+          "wins": 6,
+          "losses": 5,
+          "ties": 0,
+          "pointsFor": 1254.52,
+          "pointsAgainst": 1208.18
+        }
+      ],
+      "live": [
+        {
+          "away": {
+            "teamId": 2,
+            "points": 14
+          },
+          "home": {
+            "teamId": 11,
+            "points": 67.54
+          },
+          "awayWinProb": 0.568
+        },
+        {
+          "away": {
+            "teamId": 9,
+            "points": 70.3
+          },
+          "home": {
+            "teamId": 1,
+            "points": 23.06
+          },
+          "awayWinProb": 0.975
+        },
+        {
+          "away": {
+            "teamId": 10,
+            "points": 45
+          },
+          "home": {
+            "teamId": 7,
+            "points": 21.9
+          },
+          "awayWinProb": 0.712
+        },
+        {
+          "away": {
+            "teamId": 6,
+            "points": 78.6
+          },
+          "home": {
+            "teamId": 8,
+            "points": 38.64
+          },
+          "awayWinProb": 0.906
+        },
+        {
+          "away": {
+            "teamId": 5,
+            "points": 25.5
+          },
+          "home": {
+            "teamId": 3,
+            "points": 5.9
+          },
+          "awayWinProb": 0.848
+        },
+        {
+          "away": {
+            "teamId": 12,
+            "points": 58.9
+          },
+          "home": {
+            "teamId": 4,
+            "points": 36.92
+          },
+          "awayWinProb": 0.736
+        }
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "scheduleFromWeek": 13,
+      "pending": [],
+      "standings": [
+        {
+          "teamId": 1,
+          "wins": 4,
+          "losses": 7,
+          "ties": 0,
+          "pointsFor": 1160.7,
+          "pointsAgainst": 1401.48
+        },
+        {
+          "teamId": 2,
+          "wins": 7,
+          "losses": 4,
+          "ties": 0,
+          "pointsFor": 1283.52,
+          "pointsAgainst": 1280.18
+        },
+        {
+          "teamId": 3,
+          "wins": 1,
+          "losses": 10,
+          "ties": 0,
+          "pointsFor": 1037.1,
+          "pointsAgainst": 1310.9
+        },
+        {
+          "teamId": 4,
+          "wins": 7,
+          "losses": 4,
+          "ties": 0,
+          "pointsFor": 1342.48,
+          "pointsAgainst": 1312.4
+        },
+        {
+          "teamId": 5,
+          "wins": 2,
+          "losses": 9,
+          "ties": 0,
+          "pointsFor": 1171.78,
+          "pointsAgainst": 1422.06
+        },
+        {
+          "teamId": 6,
+          "wins": 10,
+          "losses": 1,
+          "ties": 0,
+          "pointsFor": 1567.98,
+          "pointsAgainst": 1141.62
+        },
+        {
+          "teamId": 7,
+          "wins": 7,
+          "losses": 4,
+          "ties": 0,
+          "pointsFor": 1329.24,
+          "pointsAgainst": 1215.92
+        },
+        {
+          "teamId": 8,
+          "wins": 8,
+          "losses": 3,
+          "ties": 0,
+          "pointsFor": 1367.38,
+          "pointsAgainst": 1190.02
+        },
+        {
+          "teamId": 9,
+          "wins": 3,
+          "losses": 8,
+          "ties": 0,
+          "pointsFor": 1284.48,
+          "pointsAgainst": 1372.78
+        },
+        {
+          "teamId": 10,
+          "wins": 8,
+          "losses": 3,
+          "ties": 0,
+          "pointsFor": 1484.7,
+          "pointsAgainst": 1196.2
+        },
+        {
+          "teamId": 11,
+          "wins": 3,
+          "losses": 8,
+          "ties": 0,
+          "pointsFor": 1076.56,
+          "pointsAgainst": 1308.7
+        },
+        {
+          "teamId": 12,
+          "wins": 6,
+          "losses": 5,
+          "ties": 0,
+          "pointsFor": 1254.52,
+          "pointsAgainst": 1208.18
+        }
+      ],
+      "live": [
+        {
+          "away": {
+            "teamId": 2,
+            "points": 14
+          },
+          "home": {
+            "teamId": 11,
+            "points": 67.54
+          },
+          "awayWinProb": 0.568
+        },
+        {
+          "away": {
+            "teamId": 9,
+            "points": 75.9
+          },
+          "home": {
+            "teamId": 1,
+            "points": 38.26
+          },
+          "awayWinProb": 0.98
+        },
+        {
+          "away": {
+            "teamId": 10,
+            "points": 55
+          },
+          "home": {
+            "teamId": 7,
+            "points": 28.9
+          },
+          "awayWinProb": 0.759
+        },
+        {
+          "away": {
+            "teamId": 6,
+            "points": 78.6
+          },
+          "home": {
+            "teamId": 8,
+            "points": 38.64
+          },
+          "awayWinProb": 0.906
+        },
+        {
+          "away": {
+            "teamId": 5,
+            "points": 25.5
+          },
+          "home": {
+            "teamId": 3,
+            "points": 7.3
+          },
+          "awayWinProb": 0.885
+        },
+        {
+          "away": {
+            "teamId": 12,
+            "points": 58.9
+          },
+          "home": {
+            "teamId": 4,
+            "points": 47.22
+          },
+          "awayWinProb": 0.738
+        }
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "scheduleFromWeek": 13,
+      "pending": [],
+      "standings": [
+        {
+          "teamId": 1,
+          "wins": 4,
+          "losses": 7,
+          "ties": 0,
+          "pointsFor": 1160.7,
+          "pointsAgainst": 1401.48
+        },
+        {
+          "teamId": 2,
+          "wins": 7,
+          "losses": 4,
+          "ties": 0,
+          "pointsFor": 1283.52,
+          "pointsAgainst": 1280.18
+        },
+        {
+          "teamId": 3,
+          "wins": 1,
+          "losses": 10,
+          "ties": 0,
+          "pointsFor": 1037.1,
+          "pointsAgainst": 1310.9
+        },
+        {
+          "teamId": 4,
+          "wins": 7,
+          "losses": 4,
+          "ties": 0,
+          "pointsFor": 1342.48,
+          "pointsAgainst": 1312.4
+        },
+        {
+          "teamId": 5,
+          "wins": 2,
+          "losses": 9,
+          "ties": 0,
+          "pointsFor": 1171.78,
+          "pointsAgainst": 1422.06
+        },
+        {
+          "teamId": 6,
+          "wins": 10,
+          "losses": 1,
+          "ties": 0,
+          "pointsFor": 1567.98,
+          "pointsAgainst": 1141.62
+        },
+        {
+          "teamId": 7,
+          "wins": 7,
+          "losses": 4,
+          "ties": 0,
+          "pointsFor": 1329.24,
+          "pointsAgainst": 1215.92
+        },
+        {
+          "teamId": 8,
+          "wins": 8,
+          "losses": 3,
+          "ties": 0,
+          "pointsFor": 1367.38,
+          "pointsAgainst": 1190.02
+        },
+        {
+          "teamId": 9,
+          "wins": 3,
+          "losses": 8,
+          "ties": 0,
+          "pointsFor": 1284.48,
+          "pointsAgainst": 1372.78
+        },
+        {
+          "teamId": 10,
+          "wins": 8,
+          "losses": 3,
+          "ties": 0,
+          "pointsFor": 1484.7,
+          "pointsAgainst": 1196.2
+        },
+        {
+          "teamId": 11,
+          "wins": 3,
+          "losses": 8,
+          "ties": 0,
+          "pointsFor": 1076.56,
+          "pointsAgainst": 1308.7
+        },
+        {
+          "teamId": 12,
+          "wins": 6,
+          "losses": 5,
+          "ties": 0,
+          "pointsFor": 1254.52,
+          "pointsAgainst": 1208.18
+        }
+      ],
+      "live": [
+        {
+          "away": {
+            "teamId": 2,
+            "points": 14
+          },
+          "home": {
+            "teamId": 11,
+            "points": 67.54
+          },
+          "awayWinProb": 0.568
+        },
+        {
+          "away": {
+            "teamId": 9,
+            "points": 75.9
+          },
+          "home": {
+            "teamId": 1,
+            "points": 38.26
+          },
+          "awayWinProb": 0.98
+        },
+        {
+          "away": {
+            "teamId": 10,
+            "points": 55
+          },
+          "home": {
+            "teamId": 7,
+            "points": 28.9
+          },
+          "awayWinProb": 0.759
+        },
+        {
+          "away": {
+            "teamId": 6,
+            "points": 78.6
+          },
+          "home": {
+            "teamId": 8,
+            "points": 38.64
+          },
+          "awayWinProb": 0.906
+        },
+        {
+          "away": {
+            "teamId": 5,
+            "points": 25.5
+          },
+          "home": {
+            "teamId": 3,
+            "points": 7.3
+          },
+          "awayWinProb": 0.885
+        },
+        {
+          "away": {
+            "teamId": 12,
+            "points": 58.9
+          },
+          "home": {
+            "teamId": 4,
+            "points": 47.22
+          },
+          "awayWinProb": 0.738
+        }
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "scheduleFromWeek": 13,
+      "pending": [],
+      "standings": [
+        {
+          "teamId": 1,
+          "wins": 4,
+          "losses": 8,
+          "ties": 0,
+          "pointsFor": 1238.66,
+          "pointsAgainst": 1567.92
+        },
+        {
+          "teamId": 2,
+          "wins": 7,
+          "losses": 4,
+          "ties": 0,
+          "pointsFor": 1283.52,
+          "pointsAgainst": 1280.18
+        },
+        {
+          "teamId": 3,
+          "wins": 1,
+          "losses": 11,
+          "ties": 0,
+          "pointsFor": 1083.54,
+          "pointsAgainst": 1402.14
+        },
+        {
+          "teamId": 4,
+          "wins": 8,
+          "losses": 4,
+          "ties": 0,
+          "pointsFor": 1469.9,
+          "pointsAgainst": 1408.6
+        },
+        {
+          "teamId": 5,
+          "wins": 3,
+          "losses": 9,
+          "ties": 0,
+          "pointsFor": 1263.02,
+          "pointsAgainst": 1468.5
+        },
+        {
+          "teamId": 6,
+          "wins": 11,
+          "losses": 1,
+          "ties": 0,
+          "pointsFor": 1720.02,
+          "pointsAgainst": 1257.06
+        },
+        {
+          "teamId": 7,
+          "wins": 7,
+          "losses": 4,
+          "ties": 0,
+          "pointsFor": 1329.24,
+          "pointsAgainst": 1215.92
+        },
+        {
+          "teamId": 8,
+          "wins": 8,
+          "losses": 4,
+          "ties": 0,
+          "pointsFor": 1482.82,
+          "pointsAgainst": 1342.06
+        },
+        {
+          "teamId": 9,
+          "wins": 4,
+          "losses": 8,
+          "ties": 0,
+          "pointsFor": 1450.92,
+          "pointsAgainst": 1450.74
+        },
+        {
+          "teamId": 10,
+          "wins": 8,
+          "losses": 3,
+          "ties": 0,
+          "pointsFor": 1484.7,
+          "pointsAgainst": 1196.2
+        },
+        {
+          "teamId": 11,
+          "wins": 3,
+          "losses": 8,
+          "ties": 0,
+          "pointsFor": 1076.56,
+          "pointsAgainst": 1308.7
+        },
+        {
+          "teamId": 12,
+          "wins": 6,
+          "losses": 6,
+          "ties": 0,
+          "pointsFor": 1350.72,
+          "pointsAgainst": 1335.6
+        }
+      ],
+      "live": [
+        {
+          "away": {
+            "teamId": 2,
+            "points": 113.3
+          },
+          "home": {
+            "teamId": 11,
+            "points": 131.54
+          },
+          "awayWinProb": 0.29
+        },
+        {
+          "away": {
+            "teamId": 10,
+            "points": 104.82
+          },
+          "home": {
+            "teamId": 7,
+            "points": 71.82
+          },
+          "awayWinProb": 0.838
+        }
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "scheduleFromWeek": 13,
+      "pending": [],
+      "standings": [
+        {
+          "teamId": 1,
+          "wins": 4,
+          "losses": 8,
+          "ties": 0,
+          "pointsFor": 1238.66,
+          "pointsAgainst": 1567.92
+        },
+        {
+          "teamId": 2,
+          "wins": 7,
+          "losses": 5,
+          "ties": 0,
+          "pointsFor": 1406.74,
+          "pointsAgainst": 1411.72
+        },
+        {
+          "teamId": 3,
+          "wins": 1,
+          "losses": 11,
+          "ties": 0,
+          "pointsFor": 1083.54,
+          "pointsAgainst": 1402.14
+        },
+        {
+          "teamId": 4,
+          "wins": 8,
+          "losses": 4,
+          "ties": 0,
+          "pointsFor": 1469.9,
+          "pointsAgainst": 1408.6
+        },
+        {
+          "teamId": 5,
+          "wins": 3,
+          "losses": 9,
+          "ties": 0,
+          "pointsFor": 1263.02,
+          "pointsAgainst": 1468.5
+        },
+        {
+          "teamId": 6,
+          "wins": 11,
+          "losses": 1,
+          "ties": 0,
+          "pointsFor": 1720.02,
+          "pointsAgainst": 1257.06
+        },
+        {
+          "teamId": 7,
+          "wins": 7,
+          "losses": 5,
+          "ties": 0,
+          "pointsFor": 1460.76,
+          "pointsAgainst": 1349.44
+        },
+        {
+          "teamId": 8,
+          "wins": 8,
+          "losses": 4,
+          "ties": 0,
+          "pointsFor": 1482.82,
+          "pointsAgainst": 1342.06
+        },
+        {
+          "teamId": 9,
+          "wins": 4,
+          "losses": 8,
+          "ties": 0,
+          "pointsFor": 1450.92,
+          "pointsAgainst": 1450.74
+        },
+        {
+          "teamId": 10,
+          "wins": 9,
+          "losses": 3,
+          "ties": 0,
+          "pointsFor": 1618.22,
+          "pointsAgainst": 1327.72
+        },
+        {
+          "teamId": 11,
+          "wins": 4,
+          "losses": 8,
+          "ties": 0,
+          "pointsFor": 1208.1,
+          "pointsAgainst": 1431.92
+        },
+        {
+          "teamId": 12,
+          "wins": 6,
+          "losses": 6,
+          "ties": 0,
+          "pointsFor": 1350.72,
+          "pointsAgainst": 1335.6
         }
       ],
       "live": []
